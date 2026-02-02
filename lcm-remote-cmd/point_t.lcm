@@ -1,0 +1,6 @@
+package shatapadi;
+
+struct point_t {
+    float x;
+    float y;
+}

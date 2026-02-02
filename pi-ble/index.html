@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PS5 + Throttles — LCM UI</title>
+    <style>
+      :root {
+        --bg: #071829;
+        --panel: #0b1220;
+        --accent: #0b63ff;
+        --muted: #94a3b8;
+      }
+      body {
+        background: var(--bg);
+        font-family: system-ui;
+        color: #e6eef6;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .wrap {
+        width: 960px;
+        background: linear-gradient(180deg, #071a29, #06131d);
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+      }
+      header {
+        display: flex;
+        align-items: center;
+      }
+      h1 {
+        font-size: 18px;
+        margin: 0;
+      }
+      .status {
+        margin-left: auto;
+        color: var(--muted);
+      }
+      .content {
+        display: flex;
+        gap: 18px;
+        margin-top: 18px;
+        align-items: flex-start;
+      }
+
+      /* left: dpad + small buttons */
+      .leftpanel {
+        width: 300px;
+        background: #06101a;
+        padding: 14px;
+        border-radius: 12px;
+      }
+      .dpad {
+        width: 140px;
+        height: 140px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 8px;
+        margin: auto;
+      }
+      .dpad button {
+        background: #081426;
+        border: none;
+        border-radius: 8px;
+        padding: 6px;
+        color: #bcd3e8;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      /* center: throttles */
+      .centerpanel {
+        display: flex;
+        gap: 18px;
+        align-items: center;
+        padding: 14px;
+      }
+      .throttle {
+        width: 120px;
+        height: 360px;
+        background: #051018;
+        border-radius: 18px;
+        position: block;
+        box-shadow: inset 0 -20px 60px rgba(0, 0, 0, 0.6);
+        display: flex;
+        /* align-items: fle; */
+      }
+      .knob {
+        width: 96px;
+        height: 96px;
+        border-radius: 50%;
+        background: #173046;
+        margin: auto;
+        cursor: pointer;
+        touch-action: none;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+      }
+      .thlabel {
+        text-align: center;
+        margin-top: -30px;
+        color: var(--muted);
+      }
+
+      /* right: face buttons */
+      .rightpanel {
+        width: 300px;
+        background: #06101a;
+        padding: 14px;
+        border-radius: 12px;
+      }
+      .face {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 18px;
+        justify-items: center;
+        align-items: center;
+      }
+      .face button {
+        width: 78px;
+        height: 78px;
+        border-radius: 999px;
+        border: none;
+        font-weight: 800;
+        cursor: pointer;
+      }
+      .btn-cross {
+        background: #0b63ff;
+        color: white;
+      }
+      .btn-circle {
+        background: #ef4444;
+        color: white;
+      }
+      .btn-square {
+        background: #10b981;
+        color: white;
+      }
+      .btn-tri {
+        background: #f59e0b;
+        color: black;
+      }
+
+      .log {
+        margin-top: 14px;
+        background: #031018;
+        padding: 10px;
+        border-radius: 10px;
+        height: 110px;
+        overflow: auto;
+        font-family: monospace;
+        font-size: 13px;
+        color: #bfe6ff;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+      .log.hidden {
+        height: 0;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+      }
+      .log-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 5px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .close-btn {
+        background: none;
+        border: none;
+        color: var(--muted);
+        cursor: pointer;
+        font-size: 16px;
+        padding: 0;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 3px;
+      }
+      .close-btn:hover {
+        background: #1a2332;
+        color: #fff;
+      }
+      .toggle-log-btn {
+        margin-top: 10px;
+        padding: 6px 12px;
+        border-radius: 6px;
+        border: none;
+        background: #102233;
+        color: #cfe7ff;
+        cursor: pointer;
+        font-size: 12px;
+      }
+      .hidden {
+        display: none;
+      }
+      .small-row {
+        display: flex;
+        gap: 8px;
+        margin-top: 10px;
+        justify-content: center;
+      }
+      .small-row button {
+        padding: 8px 12px;
+        border-radius: 8px;
+        border: none;
+        background: #102233;
+        color: #cfe7ff;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>PS5-style Controller + Dual Throttles</h1>
+        <div class="status" id="status">idle</div>
+        <button
+          id="connectBtn"
+          style="
+            margin-left: 12px;
+            padding: 8px 10px;
+            border-radius: 8px;
+            border: none;
+            background: var(--accent);
+            color: white;
+            cursor: pointer;
+          "
+        >
+          Connect Bridge
+        </button>
+      </header>
+
+      <div class="content">
+        <div class="leftpanel">
+          <div style="text-align: center; margin-bottom: 8px">D-Pad</div>
+          <div class="dpad">
+            <button data-cmd="DPAD_UP">▲</button>
+            <div></div>
+            <button data-cmd="DPAD_RIGHT">►</button>
+            <button data-cmd="DPAD_LEFT">◄</button>
+            <div style="text-align: center">●</div>
+            <button data-cmd="DPAD_DOWN">▼</button>
+            <div></div>
+            <div></div>
+            <div></div>
+          </div>
+          <div class="small-row" style="margin-top: 12px">
+            <button data-cmd="L1">L1</button>
+            <button data-cmd="R1">R1</button>
+            <button data-cmd="L2">L2</button>
+            <button data-cmd="R2">R2</button>
+          </div>
+        </div>
+
+        <div class="centerpanel">
+          <div>
+            <div class="throttle" id="leftThrottle">
+              <div class="knob" id="leftKnob"></div>
+            </div>
+            <div class="thlabel">Left Throttle</div>
+          </div>
+
+          <div>
+            <div class="throttle" id="rightThrottle">
+              <div class="knob" id="rightKnob"></div>
+            </div>
+            <div class="thlabel">Right Throttle</div>
+          </div>
+        </div>
+
+        <div class="rightpanel">
+          <div style="text-align: center; margin-bottom: 8px">Face Buttons</div>
+          <div class="face">
+            <button class="btn-tri" data-cmd="BTN_TRI">△</button>
+            <button class="btn-circle" data-cmd="BTN_CIRCLE">○</button>
+            <button class="btn-square" data-cmd="BTN_SQUARE">□</button>
+            <button class="btn-cross" data-cmd="BTN_CROSS">✕</button>
+          </div>
+
+          <div class="small-row">
+            <button data-cmd="OPTIONS">OPTIONS</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="log" id="logContainer">
+        <div class="log-header">
+          <span>Console Log</span>
+          <button class="close-btn" id="closeLogBtn" title="Close log">×</button>
+        </div>
+        <div id="log">log:</div>
+      </div>
+      
+      <button class="toggle-log-btn hidden" id="toggleLogBtn">Show Log</button>
+    </div>
+
+    <script>
+      const WS_URL = "ws://localhost:8765";
+      const statusEl = document.getElementById("status");
+      const logEl = document.getElementById("log");
+      const logContainer = document.getElementById("logContainer");
+      const closeLogBtn = document.getElementById("closeLogBtn");
+      const toggleLogBtn = document.getElementById("toggleLogBtn");
+      let ws = null;
+
+      // Log toggle functionality
+      closeLogBtn.addEventListener("click", () => {
+        logContainer.classList.add("hidden");
+        toggleLogBtn.classList.remove("hidden");
+      });
+
+      toggleLogBtn.addEventListener("click", () => {
+        logContainer.classList.remove("hidden");
+        toggleLogBtn.classList.add("hidden");
+      });
+
+      // State object to track all control values
+      const controlState = {
+        LEFT_THROTTLE: 0.0,
+        RIGHT_THROTTLE: 0.0,
+        DPAD_UP: false,
+        DPAD_DOWN: false,
+        DPAD_LEFT: false,
+        DPAD_RIGHT: false,
+        BTN_CROSS: false,
+        BTN_CIRCLE: false,
+        BTN_SQUARE: false,
+        BTN_TRI: false,
+        L1: false,
+        L2: false,
+        R1: false,
+        R2: false,
+        OPTIONS: false
+      };
+
+      function log(...a) {
+        logEl.textContent += "\n" + a.join(" ");
+        logEl.scrollTop = logEl.scrollHeight;
+      }
+
+      function sendStateUpdate() {
+        if (!ws || ws.readyState !== WebSocket.OPEN) {
+          log("not connected — state update");
+          return;
+        }
+        const dataPacket = JSON.stringify(controlState);
+        ws.send(dataPacket);
+        log("TX", dataPacket);
+      }
+
+      function updateState(key, value) {
+        controlState[key] = value;
+        sendStateUpdate();
+      }
+
+      document.getElementById("connectBtn").addEventListener("click", () => {
+        if (ws && ws.readyState === WebSocket.OPEN) {
+          ws.close();
+          return;
+        }
+        statusEl.textContent = "connecting...";
+        ws = new WebSocket(WS_URL);
+        ws.onopen = () => {
+          statusEl.textContent = "connected";
+          document.getElementById("connectBtn").textContent =
+            "Disconnect Bridge";
+          log("WS open");
+        };
+        ws.onclose = () => {
+          statusEl.textContent = "disconnected";
+          document.getElementById("connectBtn").textContent =
+            "Connect Bridge";
+          log("WS closed");
+        };
+        ws.onerror = (e) => {
+          statusEl.textContent = "error";
+          log("WS error", e);
+        };
+        ws.onmessage = (m) => log("bridge:", m.data);
+      });
+
+      function send(cmd) {
+        // For backwards compatibility, parse old-style commands
+        if (cmd.includes(':')) {
+          const [key, value] = cmd.split(':');
+          updateState(key, parseFloat(value));
+        } else {
+          // Handle button presses as immediate true
+          updateState(cmd, true);
+        }
+      }
+
+      // wire static buttons with proper mousedown/mouseup handling
+      document
+        .querySelectorAll("[data-cmd]")
+        .forEach((btn) => {
+          const cmd = btn.getAttribute("data-cmd");
+          
+          btn.addEventListener("mousedown", (e) => {
+            e.preventDefault();
+            updateState(cmd, true);
+          });
+          
+          btn.addEventListener("mouseup", (e) => {
+            e.preventDefault();
+            updateState(cmd, false);
+          });
+          
+          // btn.addEventListener("mouseleave", (e) => {
+          //   // If mouse leaves while pressed, release the button
+          //   updateState(cmd, false);
+          // });
+          
+          // Also handle touch events for mobile
+          // btn.addEventListener("touchstart", (e) => {
+          //   e.preventDefault();
+          //   updateState(cmd, true);
+          // });
+          
+          // btn.addEventListener("touchend", (e) => {
+          //   e.preventDefault();
+          //   updateState(cmd, false);
+          // });
+        });
+
+      // throttles: shared logic with touch/mouse drag, throttled sending
+      function setupThrottle(throttleEl, knobEl, label) {
+        const throttle = document.getElementById(throttleEl);
+        const knob = document.getElementById(knobEl);
+        const knobH = knob.offsetHeight;
+        let dragging = false;
+        let lastSent = 0;
+        let lastVal = -1;
+
+        function clamp(v, a, b) {
+          return Math.max(a, Math.min(b, v));
+        }
+
+        function sendIfNeeded(val) {
+          const now = Date.now();
+          // only send if changed by >=0.01 and at most every 50ms
+          if (Math.abs(val - lastVal) < 0.01 && now - lastSent < 50) return;
+          lastVal = val;
+          lastSent = now;
+          updateState(label, val);
+        }
+
+        function updateFromClient(clientY) {
+          const knobOffset = 131.75;
+          const rect = throttle.getBoundingClientRect();
+          const localY = clientY - rect.top - knobH - knobOffset / 2;
+          const maxY = rect.height - knobH - knobOffset;
+          const y = clamp(localY, -knobOffset, maxY);
+          
+          knob.style.transform = `translateY(${y}px)`;
+          
+          // Normalize y from range [-knobOffset, maxY] to [-1, 1]
+          // Top of throttle (y = -knobOffset) should be 1.0
+          // Center of throttle (y = maxY/2) should be 0.0
+          // Bottom of throttle (y = maxY) should be -1.0
+          const centerY = (maxY - knobOffset) / 2;
+          const norm = -(y - centerY) / (centerY + knobOffset);
+          sendIfNeeded(norm);
+        }
+
+        function centerKnob() {
+          const rect = throttle.getBoundingClientRect();
+          const knobOffset = 131.75;
+          const maxY = rect.height - knobH - knobOffset;
+          const centerY = (maxY - knobOffset) / 2;
+          knob.style.transform = `translateY(${centerY}px)`;
+          sendIfNeeded(0.0); // center position = 0.0
+        }
+
+        // mouse
+        knob.addEventListener("mousedown", (e) => {
+          dragging = true;
+          e.preventDefault();
+        });
+        window.addEventListener("mouseup", () => {
+          if (dragging) {
+            dragging = false;
+            centerKnob();
+          }
+        });
+        window.addEventListener("mousemove", (e) => {
+          if (dragging) updateFromClient(e.clientY);
+        });
+
+        // touch
+        knob.addEventListener("touchstart", (e) => {
+          dragging = true;
+          e.preventDefault();
+        });
+        window.addEventListener("touchend", () => {
+          if (dragging) {
+            dragging = false;
+            centerKnob();
+          }
+        });
+        window.addEventListener("touchmove", (e) => {
+          if (!dragging) return;
+          updateFromClient(e.touches[0].clientY);
+        });
+
+        // initialise knob at center (0.0)
+        const rect = throttle.getBoundingClientRect();
+        const knobOffset = 131.75;
+        const maxY = rect.height - knobH - knobOffset;
+        const centerY = (maxY - knobOffset) / 2;
+        knob.style.transform = `translateY(${centerY}px)`;
+        sendIfNeeded(0.0);
+      }
+
+      // wait for layout then setup
+      window.addEventListener("load", () => {
+        setupThrottle("leftThrottle", "leftKnob", "LEFT_THROTTLE");
+        setupThrottle("rightThrottle", "rightKnob", "RIGHT_THROTTLE");
+      });
+
+      // keyboard shortcuts
+      const keyMap = {
+        w: { key: "LEFT_THROTTLE", value: 1.00 },
+        s: { key: "LEFT_THROTTLE", value: -1.00 },
+        i: { key: "RIGHT_THROTTLE", value: 1.00 },
+        k: { key: "RIGHT_THROTTLE", value: -1.00 },
+        a: { key: "DPAD_LEFT", value: true },
+        d: { key: "DPAD_RIGHT", value: true },
+        j: { key: "BTN_CROSS", value: true },
+        l: { key: "BTN_SQUARE", value: true },
+      };
+      
+      document.addEventListener("keydown", (e) => {
+        if (keyMap[e.key]) {
+          const mapping = keyMap[e.key];
+          updateState(mapping.key, mapping.value);
+        }
+      });
+      
+      document.addEventListener("keyup", (e) => {
+        if (keyMap[e.key]) {
+          const mapping = keyMap[e.key];
+          // Reset boolean values to false on keyup, but leave throttle values as-is
+          if (typeof mapping.value === 'boolean') {
+            updateState(mapping.key, false);
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+# Core dependencies
+numpy>=1.21.0
+pyserial>=3.5
+pyyaml>=6.0
+
+# LCM (optional - will fallback if not available)
+# Install from: https://github.com/lcm-proj/lcm
+# python-lcm
+
+# Optional LiDAR vendor SDKs (choose based on your hardware)
+# rplidar-roboticia  # For Slamtec RPLiDAR A1/A2/A3
+# ydlidar  # For YDLIDAR X2/X4
+
+# Compression (optional)
+# python-snappy>=0.6.0  # Faster compression
+# zlib is built-in to Python
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=3.0.0
+
+# HTTP health endpoint (optional)
+flask>=2.0.0
+
+# Configuration
+toml>=0.10.2
+
+# Development tools
+black>=22.0.0
+pylint>=2.12.0

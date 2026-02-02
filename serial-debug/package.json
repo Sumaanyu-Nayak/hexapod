@@ -1,0 +1,15 @@
+{
+  "name": "electron-hc05-minimal",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "@serialport/parser-readline": "^10.5.0",
+    "serialport": "^10.5.0"
+  },
+  "devDependencies": {
+    "electron": "^36.8.0"
+  }
+}

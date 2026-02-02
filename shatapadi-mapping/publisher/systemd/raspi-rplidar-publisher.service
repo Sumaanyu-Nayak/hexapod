@@ -1,0 +1,34 @@
+[Unit]
+Description=Shatapadi LiDAR Publisher Service
+Documentation=https://github.com/your-repo/shatapadi-lidar
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/shatapadi-publisher
+Environment="PYTHONUNBUFFERED=1"
+
+# Command to run
+ExecStart=/usr/bin/python3 /home/pi/shatapadi-publisher/src/main.py \
+    --config /home/pi/shatapadi-publisher/config/config.toml \
+    --log-file /var/log/shatapadi-lidar.log
+
+# Restart policy
+Restart=on-failure
+RestartSec=5s
+StartLimitInterval=200s
+StartLimitBurst=5
+
+# Resource limits
+MemoryMax=256M
+CPUQuota=50%
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=shatapadi-lidar
+
+[Install]
+WantedBy=multi-user.target

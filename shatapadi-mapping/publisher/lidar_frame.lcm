@@ -1,0 +1,33 @@
+"""
+LCM Type Definition for LiDAR Frame
+To generate Python bindings: lcm-gen -p lidar_frame.lcm
+"""
+
+package lidar;
+
+struct point2d_t {
+    float x;
+    float y;
+    float intensity;  // 0-255 typically
+}
+
+struct lidar_frame_t {
+    int64_t timestamp_us;   // Microseconds since epoch
+    int32_t scan_id;        // Monotonic scan counter
+    int32_t num_points;     // Number of points in this scan
+    
+    // Metadata
+    string device_id;       // e.g., "rplidar_a2_01"
+    float scan_rate_hz;     // Actual scan rate
+    
+    // Point cloud data (one of these will be populated)
+    boolean compressed;     // True if compressed_data is used
+    point2d_t points[num_points];  // Uncompressed points
+    byte compressed_data[compressed_size];  // Compressed points (zlib/snappy)
+    int32_t compressed_size;
+    
+    // Transform (robot pose when scan was captured, if available)
+    float robot_x;
+    float robot_y;
+    float robot_theta;
+}

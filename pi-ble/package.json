@@ -1,0 +1,8 @@
+{
+  "name": "electron-ps5-ble",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^36.8.0" }
+}
+

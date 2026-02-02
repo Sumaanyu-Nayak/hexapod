@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HC-05 Minimal</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:16px}
+    textarea{width:100%;height:300px;font-family:monospace}
+    select,input,button{padding:6px;margin:6px 0}
+  </style>
+</head>
+<body>
+  <h3>HC-05 Minimal Terminal</h3>
+  <div>
+    <label>Port: </label>
+    <select id="ports"></select>
+    <button id="refresh">Refresh</button>
+    <br />
+    <label>Baud: </label><input id="baud" value="9600" style="width:90px" />
+    <button id="open">Open</button>
+    <button id="close" disabled>Close</button>
+  </div>
+
+  <textarea id="log" readonly></textarea>
+
+  <div>
+    <input id="send" placeholder="text to send" style="width:80%" />
+    <button id="sendBtn" disabled>Send</button>
+  </div>
+
+  <script>
+    const { SerialPort } = require('serialport');
+    const { ReadlineParser } = require('@serialport/parser-readline');
+
+    const portsSel = document.getElementById('ports');
+    const refreshBtn = document.getElementById('refresh');
+    const openBtn = document.getElementById('open');
+    const closeBtn = document.getElementById('close');
+    const baudInput = document.getElementById('baud');
+    const logEl = document.getElementById('log');
+    const sendInput = document.getElementById('send');
+    const sendBtn = document.getElementById('sendBtn');
+
+    let port = null;
+    let parser = null;
+
+    function log(...a){ logEl.value += a.join(' ') + '\n'; logEl.scrollTop = logEl.scrollHeight; }
+
+    async function listPorts(){
+      portsSel.innerHTML = '';
+      try{
+        const list = await SerialPort.list();
+        if(list.length === 0) {
+          const opt = document.createElement('option'); opt.text = 'No ports found'; opt.value = ''; portsSel.add(opt); return;
+        }
+        list.forEach(p => {
+          const opt = document.createElement('option');
+          opt.value = p.path;
+          opt.text = p.path + (p.manufacturer? ' — ' + p.manufacturer : '');
+          portsSel.add(opt);
+        });
+      }catch(e){ log('Error listing ports', e); }
+    }
+
+    refreshBtn.addEventListener('click', listPorts);
+
+    openBtn.addEventListener('click', async ()=>{
+      const path = portsSel.value; if(!path) return log('Select a port');
+      const baud = Number(baudInput.value) || 9600;
+      try{
+        port = new SerialPort({ path, baudRate: baud });
+        parser = port.pipe(new ReadlineParser({ delimiter: '\r\n' }));
+        parser.on('data', d=> log('RX:', d));
+        port.on('open', ()=>{ log('Port opened', path); openBtn.disabled=true; closeBtn.disabled=false; sendBtn.disabled=false; });
+        port.on('close', ()=>{ log('Port closed'); openBtn.disabled=false; closeBtn.disabled=true; sendBtn.disabled=true; });
+        port.on('error', e=> log('Port error', e));
+      }catch(e){ log('Open error', e); }
+    });
+
+    closeBtn.addEventListener('click', ()=>{ if(port && port.isOpen) port.close(); });
+
+    sendBtn.addEventListener('click', ()=>{
+      if(!port || !port.isOpen) return log('Port not open');
+      const t = sendInput.value;
+      port.write(t + '\n\r', (err)=>{ if(err) log('Write err', err); else log('TX:', t); });
+      sendInput.value='';
+    });
+
+    // quick init
+    listPorts();
+  </script>
+</body>
+</html>

@@ -1,0 +1,3040 @@
+[
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "BytesIO",
+        "importPath": "io",
+        "description": "io",
+        "isExtraImport": true,
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "struct",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "struct",
+        "description": "struct",
+        "detail": "struct",
+        "documentation": {}
+    },
+    {
+        "label": "shatapadi",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shatapadi",
+        "description": "shatapadi",
+        "detail": "shatapadi",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "websockets",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "websockets",
+        "description": "websockets",
+        "detail": "websockets",
+        "documentation": {}
+    },
+    {
+        "label": "lcm",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "lcm",
+        "description": "lcm",
+        "detail": "lcm",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "cmd_t",
+        "importPath": "shatapadi.cmd_t",
+        "description": "shatapadi.cmd_t",
+        "isExtraImport": true,
+        "detail": "shatapadi.cmd_t",
+        "documentation": {}
+    },
+    {
+        "label": "example_t",
+        "importPath": "exlcm",
+        "description": "exlcm",
+        "isExtraImport": true,
+        "detail": "exlcm",
+        "documentation": {}
+    },
+    {
+        "label": "ex_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "ex_t",
+        "description": "ex_t",
+        "detail": "ex_t",
+        "documentation": {}
+    },
+    {
+        "label": "header_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "header_t",
+        "description": "header_t",
+        "detail": "header_t",
+        "documentation": {}
+    },
+    {
+        "label": "quaternion_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "quaternion_t",
+        "description": "quaternion_t",
+        "detail": "quaternion_t",
+        "documentation": {}
+    },
+    {
+        "label": "vector_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "vector_t",
+        "description": "vector_t",
+        "detail": "vector_t",
+        "documentation": {}
+    },
+    {
+        "label": "contact_detection_t",
+        "importPath": "contact_detection_t",
+        "description": "contact_detection_t",
+        "isExtraImport": true,
+        "detail": "contact_detection_t",
+        "documentation": {}
+    },
+    {
+        "label": "pose_with_covariance_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pose_with_covariance_t",
+        "description": "pose_with_covariance_t",
+        "detail": "pose_with_covariance_t",
+        "documentation": {}
+    },
+    {
+        "label": "twist_with_covariance_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "twist_with_covariance_t",
+        "description": "twist_with_covariance_t",
+        "detail": "twist_with_covariance_t",
+        "documentation": {}
+    },
+    {
+        "label": "point_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "point_t",
+        "description": "point_t",
+        "detail": "point_t",
+        "documentation": {}
+    },
+    {
+        "label": "twist_t",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "twist_t",
+        "description": "twist_t",
+        "detail": "twist_t",
+        "documentation": {}
+    },
+    {
+        "label": "lldb",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "lldb",
+        "description": "lldb",
+        "detail": "lldb",
+        "documentation": {}
+    },
+    {
+        "label": "gps",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "gps",
+        "description": "gps",
+        "detail": "gps",
+        "documentation": {}
+    },
+    {
+        "label": "gps_fix_t",
+        "importPath": "gps",
+        "description": "gps",
+        "isExtraImport": true,
+        "detail": "gps",
+        "documentation": {}
+    },
+    {
+        "label": "satellite_info_t",
+        "importPath": "gps",
+        "description": "gps",
+        "isExtraImport": true,
+        "detail": "gps",
+        "documentation": {}
+    },
+    {
+        "label": "lidar",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "lidar",
+        "description": "lidar",
+        "detail": "lidar",
+        "documentation": {}
+    },
+    {
+        "label": "lidar_frame_t",
+        "importPath": "lidar",
+        "description": "lidar",
+        "isExtraImport": true,
+        "detail": "lidar",
+        "documentation": {}
+    },
+    {
+        "label": "point2d_t",
+        "importPath": "lidar",
+        "description": "lidar",
+        "isExtraImport": true,
+        "detail": "lidar",
+        "documentation": {}
+    },
+    {
+        "label": "lidar_frame_t",
+        "importPath": "lidar",
+        "description": "lidar",
+        "isExtraImport": true,
+        "detail": "lidar",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "zlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "zlib",
+        "description": "zlib",
+        "detail": "zlib",
+        "documentation": {}
+    },
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generator",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "NamedTuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "get_timestamp_us",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "RateLimit",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "get_timestamp_us",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "load_config",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "Statistics",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "timestamp_to_datetime",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "timestamp_to_datetime",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "datetime_to_timestamp",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "apply_transform_2d",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "polar_to_cartesian",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "cartesian_to_polar",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "export_to_ply",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "load_from_ply",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "downsample_points",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "compute_bounding_box",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "filter_by_distance",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_angle",
+        "importPath": "utils",
+        "description": "utils",
+        "isExtraImport": true,
+        "detail": "utils",
+        "documentation": {}
+    },
+    {
+        "label": "ProcessedScan",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "ScanProcessor",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "ScanProcessor",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "ProcessedScan",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "cartesian_to_polar",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "downsample_points",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "filter_by_angle_range",
+        "importPath": "scan_processor",
+        "description": "scan_processor",
+        "isExtraImport": true,
+        "detail": "scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "LidarScan",
+        "importPath": "simulated_lidar",
+        "description": "simulated_lidar",
+        "isExtraImport": true,
+        "detail": "simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedLidar",
+        "importPath": "simulated_lidar",
+        "description": "simulated_lidar",
+        "isExtraImport": true,
+        "detail": "simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "LidarScan",
+        "importPath": "simulated_lidar",
+        "description": "simulated_lidar",
+        "isExtraImport": true,
+        "detail": "simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "signal",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "signal",
+        "description": "signal",
+        "detail": "signal",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "LidarDriver",
+        "importPath": "lidar_driver",
+        "description": "lidar_driver",
+        "isExtraImport": true,
+        "detail": "lidar_driver",
+        "documentation": {}
+    },
+    {
+        "label": "QueueManager",
+        "importPath": "queue_manager",
+        "description": "queue_manager",
+        "isExtraImport": true,
+        "detail": "queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "OverflowPolicy",
+        "importPath": "queue_manager",
+        "description": "queue_manager",
+        "isExtraImport": true,
+        "detail": "queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "LCMPublisher",
+        "importPath": "lcm_publisher",
+        "description": "lcm_publisher",
+        "isExtraImport": true,
+        "detail": "lcm_publisher",
+        "documentation": {}
+    },
+    {
+        "label": "decode_frame",
+        "importPath": "lcm_publisher",
+        "description": "lcm_publisher",
+        "isExtraImport": true,
+        "detail": "lcm_publisher",
+        "documentation": {}
+    },
+    {
+        "label": "queue",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "queue",
+        "description": "queue",
+        "detail": "queue",
+        "documentation": {}
+    },
+    {
+        "label": "Queue",
+        "importPath": "queue",
+        "description": "queue",
+        "isExtraImport": true,
+        "detail": "queue",
+        "documentation": {}
+    },
+    {
+        "label": "Empty",
+        "importPath": "queue",
+        "description": "queue",
+        "isExtraImport": true,
+        "detail": "queue",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "toml",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "toml",
+        "description": "toml",
+        "detail": "toml",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "pytest",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pytest",
+        "description": "pytest",
+        "detail": "pytest",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QGroupBox",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidget",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTableWidgetItem",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHeaderView",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMainWindow",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QWidget",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QVBoxLayout",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QHBoxLayout",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QPushButton",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QLabel",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QGroupBox",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QSpinBox",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QDoubleSpinBox",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QTabWidget",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QStatusBar",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QFileDialog",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QMessageBox",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "QApplication",
+        "importPath": "PySide6.QtWidgets",
+        "description": "PySide6.QtWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PySide6.QtCore",
+        "description": "PySide6.QtCore",
+        "isExtraImport": true,
+        "detail": "PySide6.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QTimer",
+        "importPath": "PySide6.QtCore",
+        "description": "PySide6.QtCore",
+        "isExtraImport": true,
+        "detail": "PySide6.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QTimer",
+        "importPath": "PySide6.QtCore",
+        "description": "PySide6.QtCore",
+        "isExtraImport": true,
+        "detail": "PySide6.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PySide6.QtCore",
+        "description": "PySide6.QtCore",
+        "isExtraImport": true,
+        "detail": "PySide6.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "Qt",
+        "importPath": "PySide6.QtCore",
+        "description": "PySide6.QtCore",
+        "isExtraImport": true,
+        "detail": "PySide6.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QPoint",
+        "importPath": "PySide6.QtCore",
+        "description": "PySide6.QtCore",
+        "isExtraImport": true,
+        "detail": "PySide6.QtCore",
+        "documentation": {}
+    },
+    {
+        "label": "QColor",
+        "importPath": "PySide6.QtGui",
+        "description": "PySide6.QtGui",
+        "isExtraImport": true,
+        "detail": "PySide6.QtGui",
+        "documentation": {}
+    },
+    {
+        "label": "GPSData",
+        "importPath": "gps_listener",
+        "description": "gps_listener",
+        "isExtraImport": true,
+        "detail": "gps_listener",
+        "documentation": {}
+    },
+    {
+        "label": "SatelliteData",
+        "importPath": "gps_listener",
+        "description": "gps_listener",
+        "isExtraImport": true,
+        "detail": "gps_listener",
+        "documentation": {}
+    },
+    {
+        "label": "GPSListener",
+        "importPath": "gps_listener",
+        "description": "gps_listener",
+        "isExtraImport": true,
+        "detail": "gps_listener",
+        "documentation": {}
+    },
+    {
+        "label": "MainGUI",
+        "importPath": "gui_main",
+        "description": "gui_main",
+        "isExtraImport": true,
+        "detail": "gui_main",
+        "documentation": {}
+    },
+    {
+        "label": "Renderer2D",
+        "importPath": "renderer_2d",
+        "description": "renderer_2d",
+        "isExtraImport": true,
+        "detail": "renderer_2d",
+        "documentation": {}
+    },
+    {
+        "label": "Renderer3D",
+        "importPath": "renderer_3d",
+        "description": "renderer_3d",
+        "isExtraImport": true,
+        "detail": "renderer_3d",
+        "documentation": {}
+    },
+    {
+        "label": "MapBuilder",
+        "importPath": "map_builder",
+        "description": "map_builder",
+        "isExtraImport": true,
+        "detail": "map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "ReplayController",
+        "importPath": "map_builder",
+        "description": "map_builder",
+        "isExtraImport": true,
+        "detail": "map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "MapBuilder",
+        "importPath": "map_builder",
+        "description": "map_builder",
+        "isExtraImport": true,
+        "detail": "map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "ReplayController",
+        "importPath": "map_builder",
+        "description": "map_builder",
+        "isExtraImport": true,
+        "detail": "map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "LCMListener",
+        "importPath": "lcm_listener",
+        "description": "lcm_listener",
+        "isExtraImport": true,
+        "detail": "lcm_listener",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedListener",
+        "importPath": "lcm_listener",
+        "description": "lcm_listener",
+        "isExtraImport": true,
+        "detail": "lcm_listener",
+        "documentation": {}
+    },
+    {
+        "label": "LidarFrame",
+        "importPath": "lcm_listener",
+        "description": "lcm_listener",
+        "isExtraImport": true,
+        "detail": "lcm_listener",
+        "documentation": {}
+    },
+    {
+        "label": "GPSStatsWidget",
+        "importPath": "gps_stats_widget",
+        "description": "gps_stats_widget",
+        "isExtraImport": true,
+        "detail": "gps_stats_widget",
+        "documentation": {}
+    },
+    {
+        "label": "deque",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "pyqtgraph",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pyqtgraph",
+        "description": "pyqtgraph",
+        "detail": "pyqtgraph",
+        "documentation": {}
+    },
+    {
+        "label": "QtCore",
+        "importPath": "pyqtgraph.Qt",
+        "description": "pyqtgraph.Qt",
+        "isExtraImport": true,
+        "detail": "pyqtgraph.Qt",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "OpenGL.GL",
+        "description": "OpenGL.GL",
+        "isExtraImport": true,
+        "detail": "OpenGL.GL",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "OpenGL.GLU",
+        "description": "OpenGL.GLU",
+        "isExtraImport": true,
+        "detail": "OpenGL.GLU",
+        "documentation": {}
+    },
+    {
+        "label": "QOpenGLWidget",
+        "importPath": "PySide6.QtOpenGLWidgets",
+        "description": "PySide6.QtOpenGLWidgets",
+        "isExtraImport": true,
+        "detail": "PySide6.QtOpenGLWidgets",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedLCM",
+        "importPath": "simulated_lcm",
+        "description": "simulated_lcm",
+        "isExtraImport": true,
+        "detail": "simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedLidarScan",
+        "importPath": "simulated_lcm",
+        "description": "simulated_lcm",
+        "isExtraImport": true,
+        "detail": "simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "generate_test_sequence",
+        "importPath": "simulated_lcm",
+        "description": "simulated_lcm",
+        "isExtraImport": true,
+        "detail": "simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "tempfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tempfile",
+        "description": "tempfile",
+        "detail": "tempfile",
+        "documentation": {}
+    },
+    {
+        "label": "socket",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "socket",
+        "description": "socket",
+        "detail": "socket",
+        "documentation": {}
+    },
+    {
+        "label": "lidar_frame_t",
+        "importPath": "lidar.lidar_frame_t",
+        "description": "lidar.lidar_frame_t",
+        "isExtraImport": true,
+        "detail": "lidar.lidar_frame_t",
+        "documentation": {}
+    },
+    {
+        "label": "lidar_frame_t",
+        "importPath": "lidar.lidar_frame_t",
+        "description": "lidar.lidar_frame_t",
+        "isExtraImport": true,
+        "detail": "lidar.lidar_frame_t",
+        "documentation": {}
+    },
+    {
+        "label": "lidar_frame_t",
+        "importPath": "lidar.lidar_frame_t",
+        "description": "lidar.lidar_frame_t",
+        "isExtraImport": true,
+        "detail": "lidar.lidar_frame_t",
+        "documentation": {}
+    },
+    {
+        "label": "point2d_t",
+        "importPath": "lidar.point2d_t",
+        "description": "lidar.point2d_t",
+        "isExtraImport": true,
+        "detail": "lidar.point2d_t",
+        "documentation": {}
+    },
+    {
+        "label": "cmd_t",
+        "kind": 6,
+        "importPath": "lcm-remote-cmd.shatapadi.cmd_t",
+        "description": "lcm-remote-cmd.shatapadi.cmd_t",
+        "peekOfCode": "class cmd_t(object):\n    __slots__ = [\"timestamp\", \"left_stick\", \"right_stick\", \"power\", \"arm\"]\n    __typenames__ = [\"int64_t\", \"shatapadi.point_t\", \"shatapadi.point_t\", \"int8_t\", \"int8_t\"]\n    __dimensions__ = [None, None, None, None, None]\n    def __init__(self):\n        self.timestamp = 0\n        \"\"\" LCM Type: int64_t \"\"\"\n        self.left_stick = shatapadi.point_t()\n        \"\"\" LCM Type: shatapadi.point_t \"\"\"\n        self.right_stick = shatapadi.point_t()",
+        "detail": "lcm-remote-cmd.shatapadi.cmd_t",
+        "documentation": {}
+    },
+    {
+        "label": "point_t",
+        "kind": 6,
+        "importPath": "lcm-remote-cmd.shatapadi.point_t",
+        "description": "lcm-remote-cmd.shatapadi.point_t",
+        "peekOfCode": "class point_t(object):\n    __slots__ = [\"x\", \"y\"]\n    __typenames__ = [\"float\", \"float\"]\n    __dimensions__ = [None, None]\n    def __init__(self):\n        self.x = 0.0\n        \"\"\" LCM Type: float \"\"\"\n        self.y = 0.0\n        \"\"\" LCM Type: float \"\"\"\n    def encode(self):",
+        "detail": "lcm-remote-cmd.shatapadi.point_t",
+        "documentation": {}
+    },
+    {
+        "label": "CHANNEL",
+        "kind": 5,
+        "importPath": "lcm-remote-cmd.py-lcm-websocket",
+        "description": "lcm-remote-cmd.py-lcm-websocket",
+        "peekOfCode": "CHANNEL = \"/shatapadi/CMDS\"\nLCM_URL = 'udpm://239.255.76.67:7667?ttl=2'\nlc = lcm.LCM(LCM_URL) if LCM_URL else lcm.LCM()\nprint(\"LCM URL:\", LCM_URL or \"(default)\")\nasync def handler(ws):\n    peer = ws.remote_address\n    print(\"WS client connected:\", peer)\n    try:\n        async for msg in ws:\n            # Publish to LCM",
+        "detail": "lcm-remote-cmd.py-lcm-websocket",
+        "documentation": {}
+    },
+    {
+        "label": "LCM_URL",
+        "kind": 5,
+        "importPath": "lcm-remote-cmd.py-lcm-websocket",
+        "description": "lcm-remote-cmd.py-lcm-websocket",
+        "peekOfCode": "LCM_URL = 'udpm://239.255.76.67:7667?ttl=2'\nlc = lcm.LCM(LCM_URL) if LCM_URL else lcm.LCM()\nprint(\"LCM URL:\", LCM_URL or \"(default)\")\nasync def handler(ws):\n    peer = ws.remote_address\n    print(\"WS client connected:\", peer)\n    try:\n        async for msg in ws:\n            # Publish to LCM\n            print(type(msg))",
+        "detail": "lcm-remote-cmd.py-lcm-websocket",
+        "documentation": {}
+    },
+    {
+        "label": "lc",
+        "kind": 5,
+        "importPath": "lcm-remote-cmd.py-lcm-websocket",
+        "description": "lcm-remote-cmd.py-lcm-websocket",
+        "peekOfCode": "lc = lcm.LCM(LCM_URL) if LCM_URL else lcm.LCM()\nprint(\"LCM URL:\", LCM_URL or \"(default)\")\nasync def handler(ws):\n    peer = ws.remote_address\n    print(\"WS client connected:\", peer)\n    try:\n        async for msg in ws:\n            # Publish to LCM\n            print(type(msg))\n            msgDict = json.loads(msg)",
+        "detail": "lcm-remote-cmd.py-lcm-websocket",
+        "documentation": {}
+    },
+    {
+        "label": "CHANNEL",
+        "kind": 5,
+        "importPath": "lcm-remote-cmd.ui-python-lcm",
+        "description": "lcm-remote-cmd.ui-python-lcm",
+        "peekOfCode": "CHANNEL = \"/shatapadi/CMDS\"\nLCM_URL = 'udpm://239.255.76.70:7667?ttl=2'\nlc = lcm.LCM(LCM_URL) if LCM_URL else lcm.LCM()\nprint(\"LCM URL:\", LCM_URL or \"(default)\")\nasync def handler(ws):\n    peer = ws.remote_address\n    print(\"WS client connected:\", peer)\n    try:\n        async for msg in ws:\n            msgDict = json.loads(msg)",
+        "detail": "lcm-remote-cmd.ui-python-lcm",
+        "documentation": {}
+    },
+    {
+        "label": "LCM_URL",
+        "kind": 5,
+        "importPath": "lcm-remote-cmd.ui-python-lcm",
+        "description": "lcm-remote-cmd.ui-python-lcm",
+        "peekOfCode": "LCM_URL = 'udpm://239.255.76.70:7667?ttl=2'\nlc = lcm.LCM(LCM_URL) if LCM_URL else lcm.LCM()\nprint(\"LCM URL:\", LCM_URL or \"(default)\")\nasync def handler(ws):\n    peer = ws.remote_address\n    print(\"WS client connected:\", peer)\n    try:\n        async for msg in ws:\n            msgDict = json.loads(msg)\n            lcmMsg = cmd_t()",
+        "detail": "lcm-remote-cmd.ui-python-lcm",
+        "documentation": {}
+    },
+    {
+        "label": "lc",
+        "kind": 5,
+        "importPath": "lcm-remote-cmd.ui-python-lcm",
+        "description": "lcm-remote-cmd.ui-python-lcm",
+        "peekOfCode": "lc = lcm.LCM(LCM_URL) if LCM_URL else lcm.LCM()\nprint(\"LCM URL:\", LCM_URL or \"(default)\")\nasync def handler(ws):\n    peer = ws.remote_address\n    print(\"WS client connected:\", peer)\n    try:\n        async for msg in ws:\n            msgDict = json.loads(msg)\n            lcmMsg = cmd_t()\n            lcmMsg.timestamp = int(msgDict.get(\"timestamp\", 0))",
+        "detail": "lcm-remote-cmd.ui-python-lcm",
+        "documentation": {}
+    },
+    {
+        "label": "example_t",
+        "kind": 6,
+        "importPath": "lcm-test.exlcm.example_t",
+        "description": "lcm-test.exlcm.example_t",
+        "peekOfCode": "class example_t(object):\n    __slots__ = [\"timestamp\", \"position\", \"orientation\", \"num_ranges\", \"ranges\", \"name\", \"enabled\"]\n    __typenames__ = [\"int64_t\", \"double\", \"double\", \"int32_t\", \"int16_t\", \"string\", \"boolean\"]\n    __dimensions__ = [None, [3], [4], None, [\"num_ranges\"], None, None]\n    def __init__(self):\n        self.timestamp = 0\n        \"\"\" LCM Type: int64_t \"\"\"\n        self.position = [ 0.0 for dim0 in range(3) ]\n        \"\"\" LCM Type: double[3] \"\"\"\n        self.orientation = [ 0.0 for dim0 in range(4) ]",
+        "detail": "lcm-test.exlcm.example_t",
+        "documentation": {}
+    },
+    {
+        "label": "ex_t",
+        "kind": 6,
+        "importPath": "lcm-test.ex_t",
+        "description": "lcm-test.ex_t",
+        "peekOfCode": "class ex_t(object):\n    __slots__ = [\"val\"]\n    __typenames__ = [\"int64_t\"]\n    __dimensions__ = [None]\n    def __init__(self):\n        self.val = 0\n        \"\"\" LCM Type: int64_t \"\"\"\n    def encode(self):\n        buf = BytesIO()\n        buf.write(ex_t._get_packed_fingerprint())",
+        "detail": "lcm-test.ex_t",
+        "documentation": {}
+    },
+    {
+        "label": "my_handler",
+        "kind": 2,
+        "importPath": "lcm-test.lcm-sub",
+        "description": "lcm-test.lcm-sub",
+        "peekOfCode": "def my_handler(channel, data):\n    msg = example_t.decode(data)\n    print(\"Received message on channel \\\"%s\\\"\" % channel)\n    print(\"   timestamp   = %s\" % str(msg.timestamp))\n    print(\"   position    = %s\" % str(msg.position))\n    print(\"   orientation = %s\" % str(msg.orientation))\n    print(\"   ranges: %s\" % str(msg.ranges))\n    print(\"   name        = '%s'\" % msg.name)\n    print(\"   enabled     = %s\" % str(msg.enabled))\n    print(\"\")",
+        "detail": "lcm-test.lcm-sub",
+        "documentation": {}
+    },
+    {
+        "label": "lc",
+        "kind": 5,
+        "importPath": "lcm-test.lcm-sub",
+        "description": "lcm-test.lcm-sub",
+        "peekOfCode": "lc = lcm.LCM(\"udpm://239.255.76.67:7667?ttl=255\")\nsubscription = lc.subscribe(\"EXAMPLE\", my_handler)\ntry:\n    while True:\n        lc.handle()\nexcept KeyboardInterrupt:\n    pass",
+        "detail": "lcm-test.lcm-sub",
+        "documentation": {}
+    },
+    {
+        "label": "subscription",
+        "kind": 5,
+        "importPath": "lcm-test.lcm-sub",
+        "description": "lcm-test.lcm-sub",
+        "peekOfCode": "subscription = lc.subscribe(\"EXAMPLE\", my_handler)\ntry:\n    while True:\n        lc.handle()\nexcept KeyboardInterrupt:\n    pass",
+        "detail": "lcm-test.lcm-sub",
+        "documentation": {}
+    },
+    {
+        "label": "lc",
+        "kind": 5,
+        "importPath": "lcm-test.lcmpub",
+        "description": "lcm-test.lcmpub",
+        "peekOfCode": "lc = lcm.LCM(\"udpm://223.0.0.0:49160?ttl=12\")\nmsg = ex_t.ex_t()\nmsg.val = 42\nlc.publish(\"try\", msg.encode())",
+        "detail": "lcm-test.lcmpub",
+        "documentation": {}
+    },
+    {
+        "label": "msg",
+        "kind": 5,
+        "importPath": "lcm-test.lcmpub",
+        "description": "lcm-test.lcmpub",
+        "peekOfCode": "msg = ex_t.ex_t()\nmsg.val = 42\nlc.publish(\"try\", msg.encode())",
+        "detail": "lcm-test.lcmpub",
+        "documentation": {}
+    },
+    {
+        "label": "msg.val",
+        "kind": 5,
+        "importPath": "lcm-test.lcmpub",
+        "description": "lcm-test.lcmpub",
+        "peekOfCode": "msg.val = 42\nlc.publish(\"try\", msg.encode())",
+        "detail": "lcm-test.lcmpub",
+        "documentation": {}
+    },
+    {
+        "label": "attitude_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.attitude_t",
+        "description": "muse-lcm-test.attitude_t",
+        "peekOfCode": "class attitude_t(object):\n    __slots__ = [\"head\", \"quaternion\", \"roll_deg\", \"pitch_deg\", \"yaw_deg\", \"angular_velocity\"]\n    __typenames__ = [\"header_t\", \"double\", \"double\", \"double\", \"double\", \"double\"]\n    __dimensions__ = [None, [4], None, None, None, [3]]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.quaternion = [ 0.0 for dim0 in range(4) ]\n        \"\"\" LCM Type: double[4] \"\"\"\n        self.roll_deg = 0.0",
+        "detail": "muse-lcm-test.attitude_t",
+        "documentation": {}
+    },
+    {
+        "label": "contact_detection_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.contact_detection_t",
+        "description": "muse-lcm-test.contact_detection_t",
+        "peekOfCode": "class contact_detection_t(object):\n    __slots__ = [\"head\", \"stance_lf\", \"stance_rf\", \"stance_lh\", \"stance_rh\"]\n    __typenames__ = [\"header_t\", \"boolean\", \"boolean\", \"boolean\", \"boolean\"]\n    __dimensions__ = [None, None, None, None, None]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.stance_lf = False\n        \"\"\" LCM Type: boolean \"\"\"\n        self.stance_rf = False",
+        "detail": "muse-lcm-test.contact_detection_t",
+        "documentation": {}
+    },
+    {
+        "label": "header_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.header_t",
+        "description": "muse-lcm-test.header_t",
+        "peekOfCode": "class header_t(object):\n    __slots__ = [\"sequence_id\", \"sec\", \"nsec\", \"frame_name\"]\n    __typenames__ = [\"int32_t\", \"double\", \"double\", \"string\"]\n    __dimensions__ = [None, None, None, None]\n    def __init__(self):\n        self.sequence_id = 0\n        \"\"\" LCM Type: int32_t \"\"\"\n        self.sec = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.nsec = 0.0",
+        "detail": "muse-lcm-test.header_t",
+        "documentation": {}
+    },
+    {
+        "label": "imu_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.imu_t",
+        "description": "muse-lcm-test.imu_t",
+        "peekOfCode": "class imu_t(object):\n    __slots__ = [\"head\", \"orientation\", \"orientation_covariance\", \"angular_velocity\", \"angular_velocity_covariance\", \"linear_acceleration\", \"linear_acceleration_covariance\"]\n    __typenames__ = [\"header_t\", \"quaternion_t\", \"double\", \"vector_t\", \"double\", \"vector_t\", \"double\"]\n    __dimensions__ = [None, None, [9], None, [9], None, [9]]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.orientation = quaternion_t()\n        \"\"\" LCM Type: quaternion_t \"\"\"\n        self.orientation_covariance = [ 0.0 for dim0 in range(9) ]",
+        "detail": "muse-lcm-test.imu_t",
+        "documentation": {}
+    },
+    {
+        "label": "joint_state_with_acceleration_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.joint_state_with_acceleration_t",
+        "description": "muse-lcm-test.joint_state_with_acceleration_t",
+        "peekOfCode": "class joint_state_with_acceleration_t(object):\n    __slots__ = [\"head\", \"no_of_joints\", \"name\", \"position\", \"velocity\", \"acceleration\", \"effort\"]\n    __typenames__ = [\"header_t\", \"int32_t\", \"string\", \"double\", \"double\", \"double\", \"double\"]\n    __dimensions__ = [None, None, [\"no_of_joints\"], [\"no_of_joints\"], [\"no_of_joints\"], [\"no_of_joints\"], [\"no_of_joints\"]]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.no_of_joints = 0\n        \"\"\" LCM Type: int32_t \"\"\"\n        self.name = []",
+        "detail": "muse-lcm-test.joint_state_with_acceleration_t",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "muse-lcm-test.lcm-muse",
+        "description": "muse-lcm-test.lcm-muse",
+        "peekOfCode": "def handler(channel, data):\n    msg = contact_detection_t.decode(data)\n    print(f\"Received message on channel \\\"{channel}\\\"\")\n    print(f\"   timestamp   = {msg.head.nsec}\")\n    print(f\"   stance_lf   = {msg.stance_lf}\")\n    print(f\"   stance_rf   = {msg.stance_rf}\")\n    print(f\"   stance_lh   = {msg.stance_lh}\")\n    print(f\"   stance_rh   = {msg.stance_rh}\\n\")\nsubscription = lc.subscribe(\"/state_estimator/contact_detection\", handler)\ntry:",
+        "detail": "muse-lcm-test.lcm-muse",
+        "documentation": {}
+    },
+    {
+        "label": "lc",
+        "kind": 5,
+        "importPath": "muse-lcm-test.lcm-muse",
+        "description": "muse-lcm-test.lcm-muse",
+        "peekOfCode": "lc = lcm.LCM()\n# msg = \"hello\"\n# while True:\n#     lc.publish(\"EXAMPLE\", msg.encode())\n# __slots__ = [\"head\", \"stance_lf\", \"stance_rf\", \"stance_lh\", \"stance_rh\"]\ndef handler(channel, data):\n    msg = contact_detection_t.decode(data)\n    print(f\"Received message on channel \\\"{channel}\\\"\")\n    print(f\"   timestamp   = {msg.head.nsec}\")\n    print(f\"   stance_lf   = {msg.stance_lf}\")",
+        "detail": "muse-lcm-test.lcm-muse",
+        "documentation": {}
+    },
+    {
+        "label": "subscription",
+        "kind": 5,
+        "importPath": "muse-lcm-test.lcm-muse",
+        "description": "muse-lcm-test.lcm-muse",
+        "peekOfCode": "subscription = lc.subscribe(\"/state_estimator/contact_detection\", handler)\ntry:\n    while True:\n        msg = lc.handle()\nexcept KeyboardInterrupt:\n    exit(0)\n# time.sleep(10)\n# log_file = open(\"latLog.txt\", \"a+\")\n# def my_handler(channel, data):\n#     msg = example_t.decode(data)",
+        "detail": "muse-lcm-test.lcm-muse",
+        "documentation": {}
+    },
+    {
+        "label": "leg_odometry_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.leg_odometry_t",
+        "description": "muse-lcm-test.leg_odometry_t",
+        "peekOfCode": "class leg_odometry_t(object):\n    __slots__ = [\"head\", \"lin_vel_lf\", \"lin_vel_rf\", \"lin_vel_lh\", \"lin_vel_rh\", \"base_velocity\"]\n    __typenames__ = [\"header_t\", \"double\", \"double\", \"double\", \"double\", \"double\"]\n    __dimensions__ = [None, [3], [3], [3], [3], [3]]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.lin_vel_lf = [ 0.0 for dim0 in range(3) ]\n        \"\"\" LCM Type: double[3] \"\"\"\n        self.lin_vel_rf = [ 0.0 for dim0 in range(3) ]",
+        "detail": "muse-lcm-test.leg_odometry_t",
+        "documentation": {}
+    },
+    {
+        "label": "odometry",
+        "kind": 6,
+        "importPath": "muse-lcm-test.odometry",
+        "description": "muse-lcm-test.odometry",
+        "peekOfCode": "class odometry(object):\n    __slots__ = [\"head\", \"child_frame_id\", \"pose\", \"twist\"]\n    __typenames__ = [\"header_t\", \"string\", \"pose_with_covariance_t\", \"twist_with_covariance_t\"]\n    __dimensions__ = [None, None, None, None]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.child_frame_id = \"\"\n        \"\"\" LCM Type: string \"\"\"\n        self.pose = pose_with_covariance_t()",
+        "detail": "muse-lcm-test.odometry",
+        "documentation": {}
+    },
+    {
+        "label": "point_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.point_t",
+        "description": "muse-lcm-test.point_t",
+        "peekOfCode": "class point_t(object):\n    __slots__ = [\"x\", \"y\", \"z\"]\n    __typenames__ = [\"double\", \"double\", \"double\"]\n    __dimensions__ = [None, None, None]\n    def __init__(self):\n        self.x = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.y = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.z = 0.0",
+        "detail": "muse-lcm-test.point_t",
+        "documentation": {}
+    },
+    {
+        "label": "pose_with_covariance_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.pose_with_covariance_t",
+        "description": "muse-lcm-test.pose_with_covariance_t",
+        "peekOfCode": "class pose_with_covariance_t(object):\n    __slots__ = [\"position\", \"orientation\"]\n    __typenames__ = [\"point_t\", \"quaternion_t\"]\n    __dimensions__ = [None, None]\n    def __init__(self):\n        self.position = point_t()\n        \"\"\" LCM Type: point_t \"\"\"\n        self.orientation = quaternion_t()\n        \"\"\" LCM Type: quaternion_t \"\"\"\n    def encode(self):",
+        "detail": "muse-lcm-test.pose_with_covariance_t",
+        "documentation": {}
+    },
+    {
+        "label": "quaternion_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.quaternion_t",
+        "description": "muse-lcm-test.quaternion_t",
+        "peekOfCode": "class quaternion_t(object):\n    __slots__ = [\"x\", \"y\", \"z\", \"w\"]\n    __typenames__ = [\"double\", \"double\", \"double\", \"double\"]\n    __dimensions__ = [None, None, None, None]\n    def __init__(self):\n        self.x = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.y = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.z = 0.0",
+        "detail": "muse-lcm-test.quaternion_t",
+        "documentation": {}
+    },
+    {
+        "label": "sensor_fusion_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.sensor_fusion_t",
+        "description": "muse-lcm-test.sensor_fusion_t",
+        "peekOfCode": "class sensor_fusion_t(object):\n    __slots__ = [\"head\", \"position\", \"linear_velocity\"]\n    __typenames__ = [\"header_t\", \"double\", \"double\"]\n    __dimensions__ = [None, [3], [3]]\n    def __init__(self):\n        self.head = header_t()\n        \"\"\" LCM Type: header_t \"\"\"\n        self.position = [ 0.0 for dim0 in range(3) ]\n        \"\"\" LCM Type: double[3] \"\"\"\n        self.linear_velocity = [ 0.0 for dim0 in range(3) ]",
+        "detail": "muse-lcm-test.sensor_fusion_t",
+        "documentation": {}
+    },
+    {
+        "label": "twist_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.twist_t",
+        "description": "muse-lcm-test.twist_t",
+        "peekOfCode": "class twist_t(object):\n    __slots__ = [\"linear\", \"angular\"]\n    __typenames__ = [\"vector_t\", \"vector_t\"]\n    __dimensions__ = [None, None]\n    def __init__(self):\n        self.linear = vector_t()\n        \"\"\" LCM Type: vector_t \"\"\"\n        self.angular = vector_t()\n        \"\"\" LCM Type: vector_t \"\"\"\n    def encode(self):",
+        "detail": "muse-lcm-test.twist_t",
+        "documentation": {}
+    },
+    {
+        "label": "twist_with_covariance_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.twist_with_covariance_t",
+        "description": "muse-lcm-test.twist_with_covariance_t",
+        "peekOfCode": "class twist_with_covariance_t(object):\n    __slots__ = [\"twist\", \"covariance\"]\n    __typenames__ = [\"twist_t\", \"double\"]\n    __dimensions__ = [None, [36]]\n    def __init__(self):\n        self.twist = twist_t()\n        \"\"\" LCM Type: twist_t \"\"\"\n        self.covariance = [ 0.0 for dim0 in range(36) ]\n        \"\"\" LCM Type: double[36] \"\"\"\n    def encode(self):",
+        "detail": "muse-lcm-test.twist_with_covariance_t",
+        "documentation": {}
+    },
+    {
+        "label": "vector_t",
+        "kind": 6,
+        "importPath": "muse-lcm-test.vector_t",
+        "description": "muse-lcm-test.vector_t",
+        "peekOfCode": "class vector_t(object):\n    __slots__ = [\"x\", \"y\", \"z\"]\n    __typenames__ = [\"double\", \"double\", \"double\"]\n    __dimensions__ = [None, None, None]\n    def __init__(self):\n        self.x = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.y = 0.0\n        \"\"\" LCM Type: double \"\"\"\n        self.z = 0.0",
+        "detail": "muse-lcm-test.vector_t",
+        "documentation": {}
+    },
+    {
+        "label": "handle_new_rx_page",
+        "kind": 2,
+        "importPath": "new-remote.hexapod_remote.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "description": "new-remote.hexapod_remote.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "peekOfCode": "def handle_new_rx_page(frame: lldb.SBFrame, bp_loc, extra_args, intern_dict):\n    \"\"\"Intercept NOTIFY_DEBUGGER_ABOUT_RX_PAGES and touch the pages.\"\"\"\n    base = frame.register[\"x0\"].GetValueAsAddress()\n    page_len = frame.register[\"x1\"].GetValueAsUnsigned()\n    # Note: NOTIFY_DEBUGGER_ABOUT_RX_PAGES will check contents of the\n    # first page to see if handled it correctly. This makes diagnosing\n    # misconfiguration (e.g. missing breakpoint) easier.\n    data = bytearray(page_len)\n    data[0:8] = b'IHELPED!'\n    error = lldb.SBError()",
+        "detail": "new-remote.hexapod_remote.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "documentation": {}
+    },
+    {
+        "label": "gps_fix_t",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.gps.gps_fix_t",
+        "description": "shatapadi-mapping.gps.gps_fix_t",
+        "peekOfCode": "class gps_fix_t(object):\n    __slots__ = [\"timestamp_us\", \"gps_time_us\", \"fix_quality\", \"fix_mode\", \"satellites_used\", \"latitude_deg\", \"longitude_deg\", \"altitude_m\", \"geoid_separation_m\", \"hdop\", \"speed_knots\", \"speed_kmh\", \"track_deg\", \"magnetic_variation\", \"date\", \"nmea_sentence\", \"sentence_type\"]\n    __typenames__ = [\"int64_t\", \"int64_t\", \"int8_t\", \"int8_t\", \"int8_t\", \"double\", \"double\", \"double\", \"double\", \"float\", \"float\", \"float\", \"float\", \"float\", \"int32_t\", \"string\", \"string\"]\n    __dimensions__ = [None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]\n    def __init__(self):\n        self.timestamp_us = 0\n        \"\"\"\n        Timestamp\n        LCM Type: int64_t\n        \"\"\"",
+        "detail": "shatapadi-mapping.gps.gps_fix_t",
+        "documentation": {}
+    },
+    {
+        "label": "satellite_info_t",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.gps.satellite_info_t",
+        "description": "shatapadi-mapping.gps.satellite_info_t",
+        "peekOfCode": "class satellite_info_t(object):\n    __slots__ = [\"timestamp_us\", \"gps_satellites_in_view\", \"glonass_satellites_in_view\", \"satellites\", \"num_satellites\"]\n    __typenames__ = [\"int64_t\", \"int8_t\", \"int8_t\", \"gps.satellite_t\", \"int8_t\"]\n    __dimensions__ = [None, None, None, [32], None]\n    def __init__(self):\n        self.timestamp_us = 0\n        \"\"\" LCM Type: int64_t \"\"\"\n        self.gps_satellites_in_view = 0\n        \"\"\"\n        Microseconds since epoch",
+        "detail": "shatapadi-mapping.gps.satellite_info_t",
+        "documentation": {}
+    },
+    {
+        "label": "satellite_t",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.gps.satellite_t",
+        "description": "shatapadi-mapping.gps.satellite_t",
+        "peekOfCode": "class satellite_t(object):\n    __slots__ = [\"prn\", \"elevation\", \"azimuth\", \"snr\"]\n    __typenames__ = [\"int8_t\", \"int8_t\", \"int16_t\", \"int8_t\"]\n    __dimensions__ = [None, None, None, None]\n    def __init__(self):\n        self.prn = 0\n        \"\"\" LCM Type: int8_t \"\"\"\n        self.elevation = 0\n        \"\"\"\n        Satellite PRN number",
+        "detail": "shatapadi-mapping.gps.satellite_t",
+        "documentation": {}
+    },
+    {
+        "label": "lidar_frame_t",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.lidar.lidar_frame_t",
+        "description": "shatapadi-mapping.lidar.lidar_frame_t",
+        "peekOfCode": "class lidar_frame_t(object):\n    __slots__ = [\"timestamp_us\", \"scan_id\", \"device_id\", \"scan_rate_hz\", \"num_points\", \"points\", \"robot_x\", \"robot_y\", \"robot_theta\"]\n    __typenames__ = [\"int64_t\", \"int32_t\", \"string\", \"float\", \"int32_t\", \"lidar.point2d_t\", \"float\", \"float\", \"float\"]\n    __dimensions__ = [None, None, None, None, None, [4000], None, None, None]\n    def __init__(self):\n        self.timestamp_us = 0\n        \"\"\" LCM Type: int64_t \"\"\"\n        self.scan_id = 0\n        \"\"\"\n        Microseconds since epoch",
+        "detail": "shatapadi-mapping.lidar.lidar_frame_t",
+        "documentation": {}
+    },
+    {
+        "label": "point2d_t",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.lidar.point2d_t",
+        "description": "shatapadi-mapping.lidar.point2d_t",
+        "peekOfCode": "class point2d_t(object):\n    __slots__ = [\"x\", \"y\", \"intensity\"]\n    __typenames__ = [\"float\", \"float\", \"float\"]\n    __dimensions__ = [None, None, None]\n    def __init__(self):\n        self.x = 0.0\n        \"\"\" LCM Type: float \"\"\"\n        self.y = 0.0\n        \"\"\" LCM Type: float \"\"\"\n        self.intensity = 0.0",
+        "detail": "shatapadi-mapping.lidar.point2d_t",
+        "documentation": {}
+    },
+    {
+        "label": "PublishStats",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "description": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "peekOfCode": "class PublishStats:\n    \"\"\"Publishing statistics.\"\"\"\n    frames_sent: int = 0\n    bytes_sent: int = 0\n    frames_compressed: int = 0\n    compression_ratio: float = 0.0\n    last_publish_time_us: int = 0\nclass LCMPublisher:\n    \"\"\"\n    Publishes LiDAR frames over LCM.",
+        "detail": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "documentation": {}
+    },
+    {
+        "label": "LCMPublisher",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "description": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "peekOfCode": "class LCMPublisher:\n    \"\"\"\n    Publishes LiDAR frames over LCM.\n    Supports compression and rate limiting.\n    \"\"\"\n    def __init__(\n        self,\n        channel: str = \"LIDAR_FRAME\",\n        device_id: str = \"rplidar_01\",\n        compress: bool = False,",
+        "detail": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "documentation": {}
+    },
+    {
+        "label": "decode_frame",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "description": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "peekOfCode": "def decode_frame(message_bytes: bytes) -> Optional[ProcessedScan]:\n    \"\"\"\n    Decode a frame message (for testing/subscriber).\n    Args:\n        message_bytes: Encoded message\n    Returns:\n        ProcessedScan object or None if decode fails\n    \"\"\"\n    try:\n        # Parse header",
+        "detail": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "description": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n@dataclass\nclass PublishStats:\n    \"\"\"Publishing statistics.\"\"\"\n    frames_sent: int = 0\n    bytes_sent: int = 0\n    frames_compressed: int = 0\n    compression_ratio: float = 0.0\n    last_publish_time_us: int = 0\nclass LCMPublisher:",
+        "detail": "shatapadi-mapping.publisher.src.lcm_publisher",
+        "documentation": {}
+    },
+    {
+        "label": "LidarDriver",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.lidar_driver",
+        "description": "shatapadi-mapping.publisher.src.lidar_driver",
+        "peekOfCode": "class LidarDriver:\n    \"\"\"\n    Hardware LiDAR driver with reconnection logic.\n    Auto-detects vendor SDK or falls back to serial.\n    \"\"\"\n    def __init__(\n        self,\n        port: str = \"/dev/ttyUSB0\",\n        baudrate: int = 115200,\n        auto_detect: bool = True,",
+        "detail": "shatapadi-mapping.publisher.src.lidar_driver",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.publisher.src.lidar_driver",
+        "description": "shatapadi-mapping.publisher.src.lidar_driver",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass LidarDriver:\n    \"\"\"\n    Hardware LiDAR driver with reconnection logic.\n    Auto-detects vendor SDK or falls back to serial.\n    \"\"\"\n    def __init__(\n        self,\n        port: str = \"/dev/ttyUSB0\",\n        baudrate: int = 115200,",
+        "detail": "shatapadi-mapping.publisher.src.lidar_driver",
+        "documentation": {}
+    },
+    {
+        "label": "LidarPublisherApp",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.main",
+        "description": "shatapadi-mapping.publisher.src.main",
+        "peekOfCode": "class LidarPublisherApp:\n    \"\"\"\n    Main application that coordinates LiDAR reading, processing, and publishing.\n    \"\"\"\n    def __init__(self, config: dict, simulate: bool = False):\n        \"\"\"\n        Args:\n            config: Configuration dictionary\n            simulate: Use simulated LiDAR\n        \"\"\"",
+        "detail": "shatapadi-mapping.publisher.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.main",
+        "description": "shatapadi-mapping.publisher.src.main",
+        "peekOfCode": "def main():\n    \"\"\"Command-line interface.\"\"\"\n    parser = argparse.ArgumentParser(\n        description=\"Shatapadi LiDAR Publisher - Publish LiDAR scans over LCM\",\n        formatter_class=argparse.ArgumentDefaultsHelpFormatter\n    )\n    parser.add_argument(\n        \"--simulate\",\n        action=\"store_true\",\n        help=\"Use simulated LiDAR data instead of hardware\"",
+        "detail": "shatapadi-mapping.publisher.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.publisher.src.main",
+        "description": "shatapadi-mapping.publisher.src.main",
+        "peekOfCode": "logger = None  # Will be initialized after argument parsing\nclass LidarPublisherApp:\n    \"\"\"\n    Main application that coordinates LiDAR reading, processing, and publishing.\n    \"\"\"\n    def __init__(self, config: dict, simulate: bool = False):\n        \"\"\"\n        Args:\n            config: Configuration dictionary\n            simulate: Use simulated LiDAR",
+        "detail": "shatapadi-mapping.publisher.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "OverflowPolicy",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.queue_manager",
+        "description": "shatapadi-mapping.publisher.src.queue_manager",
+        "peekOfCode": "class OverflowPolicy(Enum):\n    \"\"\"Queue overflow handling policy.\"\"\"\n    DROP_OLDEST = \"drop_oldest\"  # Remove oldest item when full\n    DROP_LATEST = \"drop_latest\"  # Discard new item when full\n    BLOCK = \"block\"              # Block until space available\nclass QueueManager:\n    \"\"\"\n    Thread-safe bounded queue with configurable overflow policy.\n    Tracks statistics on queue usage and drops.\n    \"\"\"",
+        "detail": "shatapadi-mapping.publisher.src.queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "QueueManager",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.queue_manager",
+        "description": "shatapadi-mapping.publisher.src.queue_manager",
+        "peekOfCode": "class QueueManager:\n    \"\"\"\n    Thread-safe bounded queue with configurable overflow policy.\n    Tracks statistics on queue usage and drops.\n    \"\"\"\n    def __init__(\n        self,\n        max_size: int = 10,\n        overflow_policy: OverflowPolicy = OverflowPolicy.DROP_OLDEST\n    ):",
+        "detail": "shatapadi-mapping.publisher.src.queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "RateLimitedQueue",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.queue_manager",
+        "description": "shatapadi-mapping.publisher.src.queue_manager",
+        "peekOfCode": "class RateLimitedQueue(QueueManager):\n    \"\"\"\n    Queue manager with rate limiting on dequeue operations.\n    Useful for controlling output rate.\n    \"\"\"\n    def __init__(\n        self,\n        max_size: int = 10,\n        overflow_policy: OverflowPolicy = OverflowPolicy.DROP_OLDEST,\n        max_rate_hz: float = 10.0",
+        "detail": "shatapadi-mapping.publisher.src.queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "MultiQueue",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.queue_manager",
+        "description": "shatapadi-mapping.publisher.src.queue_manager",
+        "peekOfCode": "class MultiQueue:\n    \"\"\"\n    Manages multiple queues (e.g., separate queues for different priorities).\n    \"\"\"\n    def __init__(self, num_queues: int = 2, max_size: int = 10):\n        \"\"\"\n        Args:\n            num_queues: Number of separate queues\n            max_size: Maximum size for each queue\n        \"\"\"",
+        "detail": "shatapadi-mapping.publisher.src.queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.publisher.src.queue_manager",
+        "description": "shatapadi-mapping.publisher.src.queue_manager",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass OverflowPolicy(Enum):\n    \"\"\"Queue overflow handling policy.\"\"\"\n    DROP_OLDEST = \"drop_oldest\"  # Remove oldest item when full\n    DROP_LATEST = \"drop_latest\"  # Discard new item when full\n    BLOCK = \"block\"              # Block until space available\nclass QueueManager:\n    \"\"\"\n    Thread-safe bounded queue with configurable overflow policy.\n    Tracks statistics on queue usage and drops.",
+        "detail": "shatapadi-mapping.publisher.src.queue_manager",
+        "documentation": {}
+    },
+    {
+        "label": "ProcessedScan",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.scan_processor",
+        "description": "shatapadi-mapping.publisher.src.scan_processor",
+        "peekOfCode": "class ProcessedScan:\n    \"\"\"\n    Processed scan in Cartesian coordinates.\n    Attributes:\n        timestamp_us: Microseconds since epoch\n        scan_id: Monotonic scan counter\n        points: Nx3 array (x, y, intensity) in float32\n        num_points: Number of points\n        scan_rate_hz: Actual scan rate\n    \"\"\"",
+        "detail": "shatapadi-mapping.publisher.src.scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "ScanProcessor",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.scan_processor",
+        "description": "shatapadi-mapping.publisher.src.scan_processor",
+        "peekOfCode": "class ScanProcessor:\n    \"\"\"\n    Processes raw LiDAR scans: polar→cartesian, filtering, calibration.\n    \"\"\"\n    def __init__(\n        self,\n        min_distance: float = 0.15,\n        max_distance: float = 12.0,\n        calibration_offset_x: float = 0.0,\n        calibration_offset_y: float = 0.0,",
+        "detail": "shatapadi-mapping.publisher.src.scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "cartesian_to_polar",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.scan_processor",
+        "description": "shatapadi-mapping.publisher.src.scan_processor",
+        "peekOfCode": "def cartesian_to_polar(x: np.ndarray, y: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:\n    \"\"\"\n    Convert Cartesian coordinates to polar (utility function).\n    Args:\n        x, y: Cartesian coordinates\n    Returns:\n        (angles, distances) in radians and meters\n    \"\"\"\n    distances = np.sqrt(x**2 + y**2)\n    angles = np.arctan2(y, x)",
+        "detail": "shatapadi-mapping.publisher.src.scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "downsample_points",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.scan_processor",
+        "description": "shatapadi-mapping.publisher.src.scan_processor",
+        "peekOfCode": "def downsample_points(\n    points: np.ndarray,\n    voxel_size: float\n) -> np.ndarray:\n    \"\"\"\n    Downsample points using voxel grid approach.\n    Args:\n        points: Nx3 array (x, y, intensity)\n        voxel_size: Voxel size in meters\n    Returns:",
+        "detail": "shatapadi-mapping.publisher.src.scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "filter_by_angle_range",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.scan_processor",
+        "description": "shatapadi-mapping.publisher.src.scan_processor",
+        "peekOfCode": "def filter_by_angle_range(\n    points: np.ndarray,\n    min_angle_deg: float,\n    max_angle_deg: float\n) -> np.ndarray:\n    \"\"\"\n    Filter points by angle range.\n    Args:\n        points: Nx3 array (x, y, intensity)\n        min_angle_deg: Minimum angle in degrees",
+        "detail": "shatapadi-mapping.publisher.src.scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.publisher.src.scan_processor",
+        "description": "shatapadi-mapping.publisher.src.scan_processor",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n@dataclass\nclass ProcessedScan:\n    \"\"\"\n    Processed scan in Cartesian coordinates.\n    Attributes:\n        timestamp_us: Microseconds since epoch\n        scan_id: Monotonic scan counter\n        points: Nx3 array (x, y, intensity) in float32\n        num_points: Number of points",
+        "detail": "shatapadi-mapping.publisher.src.scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "LidarScan",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "description": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "peekOfCode": "class LidarScan:\n    \"\"\"\n    Container for a single LiDAR scan.\n    Attributes:\n        timestamp_us: Microseconds since epoch\n        scan_id: Monotonic scan counter\n        angles: Array of angles in radians (Nx1)\n        distances: Array of distances in meters (Nx1)\n        intensities: Array of intensity values 0-255 (Nx1)\n    \"\"\"",
+        "detail": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedLidar",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "description": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "peekOfCode": "class SimulatedLidar:\n    \"\"\"\n    Simulated LiDAR device that generates realistic scans.\n    Includes rotating obstacles and configurable parameters.\n    \"\"\"\n    def __init__(\n        self,\n        scan_rate_hz: float = 10.0,\n        num_points: int = 360,\n        min_distance: float = 0.15,",
+        "detail": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "FilePlayback",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "description": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "peekOfCode": "class FilePlayback:\n    \"\"\"\n    Playback LiDAR scans from a recorded file.\n    File format: Binary dump of LidarScan objects.\n    \"\"\"\n    def __init__(self, filepath: str, loop: bool = False):\n        \"\"\"\n        Args:\n            filepath: Path to recorded scan file\n            loop: Loop playback when reaching end",
+        "detail": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "description": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "peekOfCode": "logger = logging.getLogger(__name__)\n@dataclass\nclass LidarScan:\n    \"\"\"\n    Container for a single LiDAR scan.\n    Attributes:\n        timestamp_us: Microseconds since epoch\n        scan_id: Monotonic scan counter\n        angles: Array of angles in radians (Nx1)\n        distances: Array of distances in meters (Nx1)",
+        "detail": "shatapadi-mapping.publisher.src.simulated_lidar",
+        "documentation": {}
+    },
+    {
+        "label": "RateLimit",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "class RateLimit:\n    \"\"\"Simple rate limiter.\"\"\"\n    def __init__(self, max_rate_hz: float):\n        \"\"\"\n        Args:\n            max_rate_hz: Maximum rate in Hz\n        \"\"\"\n        self.min_interval = 1.0 / max_rate_hz if max_rate_hz > 0 else 0.0\n        self.last_time = 0.0\n    def should_allow(self) -> bool:",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "Statistics",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "class Statistics:\n    \"\"\"Simple statistics tracker.\"\"\"\n    def __init__(self, window_size: int = 100):\n        \"\"\"\n        Args:\n            window_size: Number of samples to track\n        \"\"\"\n        self.window_size = window_size\n        self.values = []\n        self.count = 0",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "get_timestamp_us",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def get_timestamp_us() -> int:\n    \"\"\"\n    Get current timestamp in microseconds since epoch.\n    Returns:\n        Timestamp in microseconds\n    \"\"\"\n    return int(time.time() * 1_000_000)\ndef timestamp_us_to_datetime(timestamp_us: int) -> datetime:\n    \"\"\"\n    Convert microsecond timestamp to datetime object.",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "timestamp_us_to_datetime",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def timestamp_us_to_datetime(timestamp_us: int) -> datetime:\n    \"\"\"\n    Convert microsecond timestamp to datetime object.\n    Args:\n        timestamp_us: Timestamp in microseconds\n    Returns:\n        datetime object\n    \"\"\"\n    return datetime.fromtimestamp(timestamp_us / 1_000_000)\ndef format_timestamp(timestamp_us: int) -> str:",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "format_timestamp",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def format_timestamp(timestamp_us: int) -> str:\n    \"\"\"\n    Format timestamp for logging.\n    Args:\n        timestamp_us: Timestamp in microseconds\n    Returns:\n        Formatted timestamp string\n    \"\"\"\n    dt = timestamp_us_to_datetime(timestamp_us)\n    return dt.strftime(\"%Y-%m-%d %H:%M:%S.%f\")[:-3]",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "load_config",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def load_config(config_path: Optional[str] = None) -> Dict[str, Any]:\n    \"\"\"\n    Load configuration from TOML file.\n    Falls back to default config if file doesn't exist.\n    Args:\n        config_path: Path to config file (None for default)\n    Returns:\n        Configuration dictionary\n    \"\"\"\n    # Default configuration",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "deep_merge",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def deep_merge(base: Dict, override: Dict) -> Dict:\n    \"\"\"\n    Deep merge two dictionaries.\n    Args:\n        base: Base dictionary\n        override: Override dictionary\n    Returns:\n        Merged dictionary\n    \"\"\"\n    result = base.copy()",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "setup_logging",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def setup_logging(level: str = \"INFO\", log_file: Optional[str] = None) -> logging.Logger:\n    \"\"\"\n    Setup logging configuration.\n    Args:\n        level: Logging level (DEBUG, INFO, WARNING, ERROR)\n        log_file: Optional log file path\n    Returns:\n        Configured logger\n    \"\"\"\n    # Convert string level to logging constant",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "export_scan_to_ply",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.src.utils",
+        "description": "shatapadi-mapping.publisher.src.utils",
+        "peekOfCode": "def export_scan_to_ply(points: 'np.ndarray', filepath: str) -> bool:\n    \"\"\"\n    Export scan to PLY file for visualization.\n    Args:\n        points: Nx2 or Nx3 numpy array (x, y) or (x, y, intensity)\n        filepath: Output file path\n    Returns:\n        True if successful\n    \"\"\"\n    import numpy as np",
+        "detail": "shatapadi-mapping.publisher.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "TestPolarToCartesian",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "description": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "peekOfCode": "class TestPolarToCartesian:\n    \"\"\"Test polar to Cartesian conversion.\"\"\"\n    def test_zero_angle(self):\n        \"\"\"Test conversion at 0 degrees (positive X-axis).\"\"\"\n        processor = ScanProcessor()\n        angles = np.array([0.0], dtype=np.float32)\n        distances = np.array([1.0], dtype=np.float32)\n        x, y = processor._polar_to_cartesian(angles, distances)\n        assert np.isclose(x[0], 1.0, atol=1e-6)\n        assert np.isclose(y[0], 0.0, atol=1e-6)",
+        "detail": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "TestRangeFiltering",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "description": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "peekOfCode": "class TestRangeFiltering:\n    \"\"\"Test distance range filtering.\"\"\"\n    def test_filter_invalid_distances(self):\n        \"\"\"Test filtering of out-of-range measurements.\"\"\"\n        processor = ScanProcessor(min_distance=0.2, max_distance=10.0)\n        # Create scan with some invalid distances\n        angles = np.array([0.0, np.pi/4, np.pi/2, np.pi, 3*np.pi/2], dtype=np.float32)\n        distances = np.array([0.1, 1.0, 5.0, 12.0, 3.0], dtype=np.float32)  # 0.1 and 12.0 invalid\n        intensities = np.array([100, 150, 200, 50, 180], dtype=np.uint8)\n        scan = LidarScan(",
+        "detail": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "TestCalibration",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "description": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "peekOfCode": "class TestCalibration:\n    \"\"\"Test calibration transform.\"\"\"\n    def test_translation_only(self):\n        \"\"\"Test translation calibration.\"\"\"\n        processor = ScanProcessor(\n            calibration_offset_x=1.0,\n            calibration_offset_y=2.0,\n            calibration_rotation_deg=0.0\n        )\n        # Point at origin in polar coordinates",
+        "detail": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "TestDownsampling",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "description": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "peekOfCode": "class TestDownsampling:\n    \"\"\"Test downsampling functionality.\"\"\"\n    def test_no_downsample(self):\n        \"\"\"Test with downsampling disabled.\"\"\"\n        processor = ScanProcessor(downsample_factor=1)\n        # Create scan with 10 points\n        angles = np.linspace(0, 2*np.pi, 10, endpoint=False, dtype=np.float32)\n        distances = np.ones(10, dtype=np.float32)\n        intensities = np.ones(10, dtype=np.uint8) * 100\n        scan = LidarScan(",
+        "detail": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "TestStatistics",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "description": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "peekOfCode": "class TestStatistics:\n    \"\"\"Test statistics tracking.\"\"\"\n    def test_statistics_accumulation(self):\n        \"\"\"Test that statistics accumulate correctly.\"\"\"\n        processor = ScanProcessor()\n        # Process multiple scans\n        for i in range(5):\n            angles = np.linspace(0, 2*np.pi, 360, endpoint=False, dtype=np.float32)\n            distances = np.ones(360, dtype=np.float32)\n            intensities = np.ones(360, dtype=np.uint8) * 100",
+        "detail": "shatapadi-mapping.publisher.tests.test_scan_processor",
+        "documentation": {}
+    },
+    {
+        "label": "FrameStats",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.test_subscriber",
+        "description": "shatapadi-mapping.publisher.test_subscriber",
+        "peekOfCode": "class FrameStats:\n    \"\"\"Track frame statistics.\"\"\"\n    def __init__(self):\n        self.total_frames = 0\n        self.total_points = 0\n        self.last_scan_id = -1\n        self.missed_frames = 0\n        self.start_time = time.time()\n        self.last_print_time = 0\n    def update(self, scan_id: int, num_points: int):",
+        "detail": "shatapadi-mapping.publisher.test_subscriber",
+        "documentation": {}
+    },
+    {
+        "label": "TestSubscriber",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.publisher.test_subscriber",
+        "description": "shatapadi-mapping.publisher.test_subscriber",
+        "peekOfCode": "class TestSubscriber:\n    \"\"\"LCM subscriber for testing.\"\"\"\n    def __init__(self, channel: str = \"LIDAR_FRAME\"):\n        \"\"\"\n        Args:\n            channel: LCM channel to subscribe to\n        \"\"\"\n        self.channel = channel\n        self.lc = None\n        self.stats = FrameStats()",
+        "detail": "shatapadi-mapping.publisher.test_subscriber",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.publisher.test_subscriber",
+        "description": "shatapadi-mapping.publisher.test_subscriber",
+        "peekOfCode": "def main():\n    \"\"\"Main function.\"\"\"\n    import argparse\n    parser = argparse.ArgumentParser(description=\"Test LCM Subscriber for LiDAR Publisher\")\n    parser.add_argument(\n        \"--channel\",\n        type=str,\n        default=\"LIDAR_FRAME\",\n        help=\"LCM channel to subscribe to\"\n    )",
+        "detail": "shatapadi-mapping.publisher.test_subscriber",
+        "documentation": {}
+    },
+    {
+        "label": "GPSData",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.gps_listener",
+        "description": "shatapadi-mapping.src.gps_listener",
+        "peekOfCode": "class GPSData:\n    \"\"\"Container for GPS fix data.\"\"\"\n    timestamp_us: int\n    gps_time_us: int\n    fix_quality: int\n    fix_mode: int\n    satellites_used: int\n    latitude_deg: float\n    longitude_deg: float\n    altitude_m: float",
+        "detail": "shatapadi-mapping.src.gps_listener",
+        "documentation": {}
+    },
+    {
+        "label": "SatelliteData",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.gps_listener",
+        "description": "shatapadi-mapping.src.gps_listener",
+        "peekOfCode": "class SatelliteData:\n    \"\"\"Container for satellite information.\"\"\"\n    timestamp_us: int\n    gps_satellites: int\n    glonass_satellites: int\n    satellites: list\n    num_satellites: int\n    @property\n    def total_satellites(self) -> int:\n        \"\"\"Total satellites in view.\"\"\"",
+        "detail": "shatapadi-mapping.src.gps_listener",
+        "documentation": {}
+    },
+    {
+        "label": "GPSListener",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.gps_listener",
+        "description": "shatapadi-mapping.src.gps_listener",
+        "peekOfCode": "class GPSListener:\n    \"\"\"\n    LCM listener for GPS data streams.\n    Receives GPS fix and satellite information.\n    \"\"\"\n    def __init__(\n        self,\n        lcm_url: str = \"udpm://239.255.76.67:7667?ttl=2\",\n        gps_fix_channel: str = \"/shatapadi/gps_fix\",\n        satellite_channel: str = \"/shatapadi/gps_satellites\",",
+        "detail": "shatapadi-mapping.src.gps_listener",
+        "documentation": {}
+    },
+    {
+        "label": "GPSStatsWidget",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.gps_stats_widget",
+        "description": "shatapadi-mapping.src.gps_stats_widget",
+        "peekOfCode": "class GPSStatsWidget(QWidget):\n    \"\"\"\n    Widget displaying GPS fix and satellite statistics.\n    \"\"\"\n    def __init__(self, parent=None):\n        \"\"\"Initialize GPS statistics widget.\"\"\"\n        super().__init__(parent)\n        # Data references\n        self.gps_data: Optional[GPSData] = None\n        self.satellite_data: Optional[SatelliteData] = None",
+        "detail": "shatapadi-mapping.src.gps_stats_widget",
+        "documentation": {}
+    },
+    {
+        "label": "MainGUI",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.gui_main",
+        "description": "shatapadi-mapping.src.gui_main",
+        "peekOfCode": "class MainGUI(QMainWindow):\n    \"\"\"\n    Main application window with controls and visualization.\n    \"\"\"\n    def __init__(\n        self,\n        renderer_2d,\n        renderer_3d,\n        gps_widget=None,\n        update_callback: Optional[Callable] = None",
+        "detail": "shatapadi-mapping.src.gui_main",
+        "documentation": {}
+    },
+    {
+        "label": "LidarFrame",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.lcm_listener",
+        "description": "shatapadi-mapping.src.lcm_listener",
+        "peekOfCode": "class LidarFrame:\n    \"\"\"Container for decoded LiDAR frame data.\"\"\"\n    timestamp: int  # microseconds\n    points: np.ndarray  # Nx2 array of (x, y) points in meters\n    ranges: Optional[np.ndarray] = None  # Raw ranges (optional)\n    angles: Optional[np.ndarray] = None  # Raw angles (optional)\nclass LCMListener:\n    \"\"\"\n    LCM listener that runs in a background thread.\n    Decodes messages and pushes frames to a thread-safe queue.",
+        "detail": "shatapadi-mapping.src.lcm_listener",
+        "documentation": {}
+    },
+    {
+        "label": "LCMListener",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.lcm_listener",
+        "description": "shatapadi-mapping.src.lcm_listener",
+        "peekOfCode": "class LCMListener:\n    \"\"\"\n    LCM listener that runs in a background thread.\n    Decodes messages and pushes frames to a thread-safe queue.\n    \"\"\"\n    def __init__(\n        self,\n        channel: str = \"LIDAR_SCAN\",\n        queue_size: int = 100,\n        message_decoder: Optional[Callable] = None",
+        "detail": "shatapadi-mapping.src.lcm_listener",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedListener",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.lcm_listener",
+        "description": "shatapadi-mapping.src.lcm_listener",
+        "peekOfCode": "class SimulatedListener:\n    \"\"\"\n    Simulated listener for testing without LCM.\n    Generates synthetic data at a controlled rate.\n    \"\"\"\n    def __init__(\n        self,\n        channel: str = \"SIMULATED\",\n        frame_rate: float = 10.0\n    ):",
+        "detail": "shatapadi-mapping.src.lcm_listener",
+        "documentation": {}
+    },
+    {
+        "label": "MappingApplication",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.main",
+        "description": "shatapadi-mapping.src.main",
+        "peekOfCode": "class MappingApplication:\n    \"\"\"\n    Main application controller.\n    Coordinates GUI, data ingestion, and map building.\n    \"\"\"\n    def __init__(\n        self,\n        use_simulation: bool = False,\n        lcm_channel: str = \"LIDAR_FRAME\",\n        update_rate: float = 30.0,",
+        "detail": "shatapadi-mapping.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.main",
+        "description": "shatapadi-mapping.src.main",
+        "peekOfCode": "def main():\n    \"\"\"Command-line interface.\"\"\"\n    parser = argparse.ArgumentParser(\n        description=\"Shatapadi LiDAR Mapping Application\",\n        formatter_class=argparse.ArgumentDefaultsHelpFormatter\n    )\n    parser.add_argument(\n        \"--simulate\",\n        action=\"store_true\",\n        help=\"Run with simulated LCM data\"",
+        "detail": "shatapadi-mapping.src.main",
+        "documentation": {}
+    },
+    {
+        "label": "MapFrame",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.map_builder",
+        "description": "shatapadi-mapping.src.map_builder",
+        "peekOfCode": "class MapFrame:\n    \"\"\"Container for a stored map frame (for replay).\"\"\"\n    timestamp: int\n    points: np.ndarray\n    frame_index: int\nclass MapBuilder:\n    \"\"\"\n    Accumulates LiDAR scans into a world map.\n    Maintains both point cloud and occupancy grid representations.\n    \"\"\"",
+        "detail": "shatapadi-mapping.src.map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "MapBuilder",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.map_builder",
+        "description": "shatapadi-mapping.src.map_builder",
+        "peekOfCode": "class MapBuilder:\n    \"\"\"\n    Accumulates LiDAR scans into a world map.\n    Maintains both point cloud and occupancy grid representations.\n    \"\"\"\n    def __init__(\n        self,\n        map_size: float = 50.0,\n        resolution: float = 0.1,\n        buffer_size: int = 100",
+        "detail": "shatapadi-mapping.src.map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "ReplayController",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.map_builder",
+        "description": "shatapadi-mapping.src.map_builder",
+        "peekOfCode": "class ReplayController:\n    \"\"\"\n    Controls frame replay functionality.\n    \"\"\"\n    def __init__(self, map_builder: MapBuilder):\n        \"\"\"\n        Args:\n            map_builder: MapBuilder instance to control\n        \"\"\"\n        self.map_builder = map_builder",
+        "detail": "shatapadi-mapping.src.map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "Renderer2D",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.renderer_2d",
+        "description": "shatapadi-mapping.src.renderer_2d",
+        "peekOfCode": "class Renderer2D:\n    \"\"\"\n    Fast 2D renderer for LiDAR map visualization.\n    Uses pyqtgraph's ScatterPlotItem for efficient rendering.\n    \"\"\"\n    def __init__(\n        self,\n        map_size: float = 50.0,\n        parent=None\n    ):",
+        "detail": "shatapadi-mapping.src.renderer_2d",
+        "documentation": {}
+    },
+    {
+        "label": "Renderer3D",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.renderer_3d",
+        "description": "shatapadi-mapping.src.renderer_3d",
+        "peekOfCode": "class Renderer3D(QOpenGLWidget):\n    \"\"\"\n    OpenGL-based 3D point cloud viewer.\n    Supports mouse-controlled rotation, pan, and zoom.\n    \"\"\"\n    def __init__(self, parent=None):\n        \"\"\"\n        Args:\n            parent: Parent widget (optional)\n        \"\"\"",
+        "detail": "shatapadi-mapping.src.renderer_3d",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedLidarScan",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.simulated_lcm",
+        "description": "shatapadi-mapping.src.simulated_lcm",
+        "peekOfCode": "class SimulatedLidarScan:\n    \"\"\"Simple LiDAR scan message structure for simulation.\"\"\"\n    def __init__(self):\n        self.timestamp: int = 0  # microseconds\n        self.num_points: int = 0\n        self.ranges: np.ndarray = np.array([])\n        self.angles: np.ndarray = np.array([])\n    def encode(self) -> bytes:\n        \"\"\"Encode to bytes (dummy implementation for compatibility).\"\"\"\n        # In real LCM, this would use the generated encode method",
+        "detail": "shatapadi-mapping.src.simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "SimulatedLCM",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.src.simulated_lcm",
+        "description": "shatapadi-mapping.src.simulated_lcm",
+        "peekOfCode": "class SimulatedLCM:\n    \"\"\"\n    Generates synthetic LiDAR scans for testing.\n    Creates a rotating scan pattern with a moving obstacle.\n    \"\"\"\n    def __init__(\n        self,\n        num_points: int = 360,\n        scan_rate: float = 10.0,\n        radius: float = 5.0,",
+        "detail": "shatapadi-mapping.src.simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "generate_test_sequence",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.simulated_lcm",
+        "description": "shatapadi-mapping.src.simulated_lcm",
+        "peekOfCode": "def generate_test_sequence(num_scans: int = 100) -> list:\n    \"\"\"\n    Generate a sequence of test scans for unit testing.\n    Args:\n        num_scans: Number of scans to generate\n    Returns:\n        List of SimulatedLidarScan messages\n    \"\"\"\n    simulator = SimulatedLCM(num_points=360, scan_rate=10.0)\n    scans = []",
+        "detail": "shatapadi-mapping.src.simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.simulated_lcm",
+        "description": "shatapadi-mapping.src.simulated_lcm",
+        "peekOfCode": "def main():\n    \"\"\"Command-line interface for simulated LCM publisher.\"\"\"\n    parser = argparse.ArgumentParser(\n        description=\"Simulated LiDAR data publisher for testing\"\n    )\n    parser.add_argument(\n        \"--channel\",\n        type=str,\n        default=\"LIDAR_SCAN\",\n        help=\"LCM channel name (default: LIDAR_SCAN)\"",
+        "detail": "shatapadi-mapping.src.simulated_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "timestamp_to_datetime",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def timestamp_to_datetime(timestamp_us: int) -> datetime:\n    \"\"\"\n    Convert microsecond timestamp to datetime object.\n    Args:\n        timestamp_us: Timestamp in microseconds since epoch\n    Returns:\n        datetime object\n    \"\"\"\n    return datetime.fromtimestamp(timestamp_us / 1e6)\ndef datetime_to_timestamp(dt: datetime) -> int:",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "datetime_to_timestamp",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def datetime_to_timestamp(dt: datetime) -> int:\n    \"\"\"\n    Convert datetime object to microsecond timestamp.\n    Args:\n        dt: datetime object\n    Returns:\n        Timestamp in microseconds since epoch\n    \"\"\"\n    return int(dt.timestamp() * 1e6)\ndef apply_transform_2d(points: np.ndarray, x: float, y: float, theta: float) -> np.ndarray:",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "apply_transform_2d",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def apply_transform_2d(points: np.ndarray, x: float, y: float, theta: float) -> np.ndarray:\n    \"\"\"\n    Apply 2D rigid transform (translation + rotation) to points.\n    Args:\n        points: Nx2 or Nx3 array of points\n        x: Translation in x (meters)\n        y: Translation in y (meters)\n        theta: Rotation angle (radians)\n    Returns:\n        Transformed points (same shape as input)",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "polar_to_cartesian",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def polar_to_cartesian(ranges: np.ndarray, angles: np.ndarray) -> np.ndarray:\n    \"\"\"\n    Convert polar coordinates (range, angle) to Cartesian (x, y).\n    Args:\n        ranges: Array of distances (meters)\n        angles: Array of angles (radians)\n    Returns:\n        Nx2 array of (x, y) points\n    \"\"\"\n    x = ranges * np.cos(angles)",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "cartesian_to_polar",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def cartesian_to_polar(points: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:\n    \"\"\"\n    Convert Cartesian coordinates to polar.\n    Args:\n        points: Nx2 array of (x, y) points\n    Returns:\n        Tuple of (ranges, angles)\n    \"\"\"\n    ranges = np.sqrt(points[:, 0]**2 + points[:, 1]**2)\n    angles = np.arctan2(points[:, 1], points[:, 0])",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "export_to_ply",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def export_to_ply(\n    points: np.ndarray,\n    filepath: Path,\n    timestamp: Optional[int] = None,\n    comment: Optional[str] = None\n) -> bool:\n    \"\"\"\n    Export point cloud to PLY format (ASCII).\n    Args:\n        points: Nx2 or Nx3 array of points",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "load_from_ply",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def load_from_ply(filepath: Path) -> Optional[np.ndarray]:\n    \"\"\"\n    Load point cloud from PLY file (ASCII format).\n    Args:\n        filepath: Input file path\n    Returns:\n        Nx3 array of points, or None if failed\n    \"\"\"\n    try:\n        points = []",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "downsample_points",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def downsample_points(points: np.ndarray, voxel_size: float) -> np.ndarray:\n    \"\"\"\n    Downsample points using voxel grid filter.\n    Args:\n        points: Nx2 or Nx3 array of points\n        voxel_size: Size of voxel grid cells\n    Returns:\n        Downsampled points\n    \"\"\"\n    if points.shape[0] == 0:",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "compute_bounding_box",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def compute_bounding_box(points: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:\n    \"\"\"\n    Compute axis-aligned bounding box of points.\n    Args:\n        points: Nx2 or Nx3 array of points\n    Returns:\n        Tuple of (min_coords, max_coords)\n    \"\"\"\n    if points.shape[0] == 0:\n        dim = points.shape[1]",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "filter_by_distance",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def filter_by_distance(points: np.ndarray, max_distance: float) -> np.ndarray:\n    \"\"\"\n    Filter points beyond a maximum distance from origin.\n    Args:\n        points: Nx2 or Nx3 array of points\n        max_distance: Maximum allowed distance (meters)\n    Returns:\n        Filtered points\n    \"\"\"\n    if points.shape[0] == 0:",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_angle",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def normalize_angle(angle: float) -> float:\n    \"\"\"\n    Normalize angle to [-pi, pi] range.\n    Args:\n        angle: Angle in radians\n    Returns:\n        Normalized angle\n    \"\"\"\n    while angle > np.pi:\n        angle -= 2 * np.pi",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "create_grid_lines",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.src.utils",
+        "description": "shatapadi-mapping.src.utils",
+        "peekOfCode": "def create_grid_lines(map_size: float, spacing: float) -> Tuple[np.ndarray, np.ndarray]:\n    \"\"\"\n    Create grid lines for visualization.\n    Args:\n        map_size: Total map size (meters)\n        spacing: Grid line spacing (meters)\n    Returns:\n        Tuple of (x_lines, y_lines) as Nx2 arrays\n    \"\"\"\n    half_size = map_size / 2",
+        "detail": "shatapadi-mapping.src.utils",
+        "documentation": {}
+    },
+    {
+        "label": "TestSimulatedLidarScan",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_lcm_simulator",
+        "description": "shatapadi-mapping.tests.test_lcm_simulator",
+        "peekOfCode": "class TestSimulatedLidarScan:\n    \"\"\"Test cases for SimulatedLidarScan message.\"\"\"\n    def test_initialization(self):\n        \"\"\"Test scan message initialization.\"\"\"\n        scan = SimulatedLidarScan()\n        assert scan.timestamp == 0\n        assert scan.num_points == 0\n        assert len(scan.ranges) == 0\n        assert len(scan.angles) == 0\nclass TestSimulatedLCM:",
+        "detail": "shatapadi-mapping.tests.test_lcm_simulator",
+        "documentation": {}
+    },
+    {
+        "label": "TestSimulatedLCM",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_lcm_simulator",
+        "description": "shatapadi-mapping.tests.test_lcm_simulator",
+        "peekOfCode": "class TestSimulatedLCM:\n    \"\"\"Test cases for SimulatedLCM generator.\"\"\"\n    def test_initialization(self):\n        \"\"\"Test simulator initialization with default parameters.\"\"\"\n        sim = SimulatedLCM()\n        assert sim.num_points == 360\n        assert sim.scan_rate == 10.0\n        assert sim.radius == 5.0\n        assert sim.noise_std == 0.05\n    def test_custom_initialization(self):",
+        "detail": "shatapadi-mapping.tests.test_lcm_simulator",
+        "documentation": {}
+    },
+    {
+        "label": "TestGenerateTestSequence",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_lcm_simulator",
+        "description": "shatapadi-mapping.tests.test_lcm_simulator",
+        "peekOfCode": "class TestGenerateTestSequence:\n    \"\"\"Test cases for test sequence generation.\"\"\"\n    def test_sequence_length(self):\n        \"\"\"Test that correct number of scans is generated.\"\"\"\n        scans = generate_test_sequence(num_scans=10)\n        assert len(scans) == 10\n    def test_sequence_timestamps_increasing(self):\n        \"\"\"Test that timestamps increase monotonically.\"\"\"\n        scans = generate_test_sequence(num_scans=20)\n        timestamps = [scan.timestamp for scan in scans]",
+        "detail": "shatapadi-mapping.tests.test_lcm_simulator",
+        "documentation": {}
+    },
+    {
+        "label": "TestMapBuilder",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_map_builder",
+        "description": "shatapadi-mapping.tests.test_map_builder",
+        "peekOfCode": "class TestMapBuilder:\n    \"\"\"Test cases for MapBuilder class.\"\"\"\n    def test_initialization(self):\n        \"\"\"Test map builder initialization.\"\"\"\n        builder = MapBuilder(map_size=20.0, resolution=0.1, buffer_size=50)\n        assert builder.map_size == 20.0\n        assert builder.resolution == 0.1\n        assert builder.buffer_size == 50\n        assert builder.grid_size == 200  # 20 / 0.1\n        assert builder.total_points == 0",
+        "detail": "shatapadi-mapping.tests.test_map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "TestReplayController",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_map_builder",
+        "description": "shatapadi-mapping.tests.test_map_builder",
+        "peekOfCode": "class TestReplayController:\n    \"\"\"Test cases for ReplayController.\"\"\"\n    def test_initialization(self):\n        \"\"\"Test replay controller initialization.\"\"\"\n        builder = MapBuilder()\n        controller = ReplayController(builder)\n        assert not controller.is_replay_active()\n        assert controller.replay_index == 0\n    def test_enable_disable_replay(self):\n        \"\"\"Test enabling and disabling replay mode.\"\"\"",
+        "detail": "shatapadi-mapping.tests.test_map_builder",
+        "documentation": {}
+    },
+    {
+        "label": "TestTimestampConversion",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_utils",
+        "description": "shatapadi-mapping.tests.test_utils",
+        "peekOfCode": "class TestTimestampConversion:\n    \"\"\"Test timestamp conversion functions.\"\"\"\n    def test_timestamp_to_datetime(self):\n        \"\"\"Test converting microsecond timestamp to datetime.\"\"\"\n        # Known timestamp: 2020-01-01 00:00:00\n        timestamp_us = 1577836800 * 1000000\n        dt = timestamp_to_datetime(timestamp_us)\n        assert dt.year == 2020\n        assert dt.month == 1\n        assert dt.day == 1",
+        "detail": "shatapadi-mapping.tests.test_utils",
+        "documentation": {}
+    },
+    {
+        "label": "TestTransforms",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_utils",
+        "description": "shatapadi-mapping.tests.test_utils",
+        "peekOfCode": "class TestTransforms:\n    \"\"\"Test coordinate transformation functions.\"\"\"\n    def test_apply_transform_translation_only(self):\n        \"\"\"Test 2D transform with only translation.\"\"\"\n        points = np.array([[0, 0], [1, 0], [0, 1]], dtype=np.float32)\n        transformed = apply_transform_2d(points, x=5, y=3, theta=0)\n        expected = np.array([[5, 3], [6, 3], [5, 4]], dtype=np.float32)\n        assert np.allclose(transformed, expected, atol=0.01)\n    def test_apply_transform_rotation_only(self):\n        \"\"\"Test 2D transform with only rotation.\"\"\"",
+        "detail": "shatapadi-mapping.tests.test_utils",
+        "documentation": {}
+    },
+    {
+        "label": "TestPLYExport",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_utils",
+        "description": "shatapadi-mapping.tests.test_utils",
+        "peekOfCode": "class TestPLYExport:\n    \"\"\"Test PLY file export/import.\"\"\"\n    def test_export_2d_points(self):\n        \"\"\"Test exporting 2D points to PLY.\"\"\"\n        points = np.array([[1, 2], [3, 4], [5, 6]], dtype=np.float32)\n        with tempfile.NamedTemporaryFile(suffix='.ply', delete=False) as f:\n            filepath = Path(f.name)\n        try:\n            success = export_to_ply(points, filepath)\n            assert success",
+        "detail": "shatapadi-mapping.tests.test_utils",
+        "documentation": {}
+    },
+    {
+        "label": "TestPointOperations",
+        "kind": 6,
+        "importPath": "shatapadi-mapping.tests.test_utils",
+        "description": "shatapadi-mapping.tests.test_utils",
+        "peekOfCode": "class TestPointOperations:\n    \"\"\"Test point cloud operations.\"\"\"\n    def test_downsample_points(self):\n        \"\"\"Test point cloud downsampling.\"\"\"\n        # Create dense points\n        points = np.random.rand(1000, 2) * 10\n        # Downsample with 1m voxels\n        downsampled = downsample_points(points, voxel_size=1.0)\n        # Should have fewer points\n        assert downsampled.shape[0] < points.shape[0]",
+        "detail": "shatapadi-mapping.tests.test_utils",
+        "documentation": {}
+    },
+    {
+        "label": "relay_lcm_multicast_to_unicast",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.lcm_relay",
+        "description": "shatapadi-mapping.lcm_relay",
+        "peekOfCode": "def relay_lcm_multicast_to_unicast(target_ip, target_port=7667):\n    \"\"\"\n    Relay LCM multicast messages to a specific IP via unicast UDP.\n    Args:\n        target_ip: IP address of the receiving computer (Mac)\n        target_port: Port to send to (default 7667)\n    \"\"\"\n    print(f\"LCM Multicast to Unicast Relay\")\n    print(f\"=\" * 60)\n    print(f\"Receiving from: udpm://239.255.76.67:7667\")",
+        "detail": "shatapadi-mapping.lcm_relay",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_lcm_receive",
+        "description": "shatapadi-mapping.test_lcm_receive",
+        "peekOfCode": "def handler(channel, data):\n    global message_count\n    message_count += 1\n    # Try to decode header\n    try:\n        header_size = struct.calcsize('<qiifBB')\n        timestamp_us, scan_id, num_points, scan_rate, compressed, device_id_len = struct.unpack(\n            '<qiifBB',\n            data[:header_size]\n        )",
+        "detail": "shatapadi-mapping.test_lcm_receive",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_lcm_receive",
+        "description": "shatapadi-mapping.test_lcm_receive",
+        "peekOfCode": "def main():\n    print(\"LCM Test Receiver\")\n    print(\"=\" * 60)\n    print(\"Listening on channel: LIDAR_FRAME\")\n    print(\"URL: udpm://239.255.76.67:7667?ttl=255\")\n    print(\"Press Ctrl+C to stop\")\n    print(\"=\" * 60)\n    try:\n        lc = lcm.LCM()\n        print(\"LCM initialized successfully\")",
+        "detail": "shatapadi-mapping.test_lcm_receive",
+        "documentation": {}
+    },
+    {
+        "label": "message_count",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_lcm_receive",
+        "description": "shatapadi-mapping.test_lcm_receive",
+        "peekOfCode": "message_count = 0\ndef handler(channel, data):\n    global message_count\n    message_count += 1\n    # Try to decode header\n    try:\n        header_size = struct.calcsize('<qiifBB')\n        timestamp_us, scan_id, num_points, scan_rate, compressed, device_id_len = struct.unpack(\n            '<qiifBB',\n            data[:header_size]",
+        "detail": "shatapadi-mapping.test_lcm_receive",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_lcm_tcp",
+        "description": "shatapadi-mapping.test_lcm_tcp",
+        "peekOfCode": "def handler(channel, data):\n    global message_count\n    message_count += 1\n    # Try to decode header\n    try:\n        header_size = struct.calcsize('<qiifBB')\n        timestamp_us, scan_id, num_points, scan_rate, compressed, device_id_len = struct.unpack(\n            '<qiifBB',\n            data[:header_size]\n        )",
+        "detail": "shatapadi-mapping.test_lcm_tcp",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_lcm_tcp",
+        "description": "shatapadi-mapping.test_lcm_tcp",
+        "peekOfCode": "def main():\n    print(\"LCM TCP Test Receiver\")\n    print(\"=\" * 60)\n    print(\"This will try to receive using TCP relay\")\n    print(\"You need to start lcm-tun or lcm-relay on the Raspberry Pi\")\n    print(\"Press Ctrl+C to stop\")\n    print(\"=\" * 60)\n    # Try with file:// provider which works locally\n    try:\n        print(\"Trying file:// provider for local testing...\")",
+        "detail": "shatapadi-mapping.test_lcm_tcp",
+        "documentation": {}
+    },
+    {
+        "label": "message_count",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_lcm_tcp",
+        "description": "shatapadi-mapping.test_lcm_tcp",
+        "peekOfCode": "message_count = 0\ndef handler(channel, data):\n    global message_count\n    message_count += 1\n    # Try to decode header\n    try:\n        header_size = struct.calcsize('<qiifBB')\n        timestamp_us, scan_id, num_points, scan_rate, compressed, device_id_len = struct.unpack(\n            '<qiifBB',\n            data[:header_size]",
+        "detail": "shatapadi-mapping.test_lcm_tcp",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_lcm_types",
+        "description": "shatapadi-mapping.test_lcm_types",
+        "peekOfCode": "def handler(channel, data):\n    global message_count\n    message_count += 1\n    # Decode using LCM message type\n    try:\n        msg = lidar_frame_t.decode(data)\n        print(f\"Message #{message_count}:\")\n        print(f\"  Device: {msg.device_id}\")\n        print(f\"  Scan ID: {msg.scan_id}\")\n        print(f\"  Points: {msg.num_points}\")",
+        "detail": "shatapadi-mapping.test_lcm_types",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_lcm_types",
+        "description": "shatapadi-mapping.test_lcm_types",
+        "peekOfCode": "def main():\n    print(\"LCM Test Receiver (using lidar_frame_t)\")\n    print(\"=\" * 60)\n    print(\"Listening on channel: LIDAR_FRAME\")\n    print(\"Press Ctrl+C to stop\")\n    print(\"=\" * 60)\n    lc = lcm.LCM(\"udpm://239.255.76.67:7667?ttl=255\")\n    print(\"LCM initialized successfully\")\n    subscription = lc.subscribe(\"LIDAR_FRAME\", handler)\n    print(\"Subscribed to channel\")",
+        "detail": "shatapadi-mapping.test_lcm_types",
+        "documentation": {}
+    },
+    {
+        "label": "message_count",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_lcm_types",
+        "description": "shatapadi-mapping.test_lcm_types",
+        "peekOfCode": "message_count = 0\ndef handler(channel, data):\n    global message_count\n    message_count += 1\n    # Decode using LCM message type\n    try:\n        msg = lidar_frame_t.decode(data)\n        print(f\"Message #{message_count}:\")\n        print(f\"  Device: {msg.device_id}\")\n        print(f\"  Scan ID: {msg.scan_id}\")",
+        "detail": "shatapadi-mapping.test_lcm_types",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_listen_30s",
+        "description": "shatapadi-mapping.test_listen_30s",
+        "peekOfCode": "def handler(channel, data):\n    global message_count, last_message_time\n    message_count += 1\n    last_message_time = time.time()\n    try:\n        msg = lidar_frame_t.decode(data)\n        elapsed = time.time() - start_time\n        print(f\"[{elapsed:6.2f}s] Message #{message_count}: device={msg.device_id}, \"\n              f\"scan_id={msg.scan_id}, points={msg.num_points}, rate={msg.scan_rate_hz:.1f}Hz\")\n    except Exception as e:",
+        "detail": "shatapadi-mapping.test_listen_30s",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_listen_30s",
+        "description": "shatapadi-mapping.test_listen_30s",
+        "peekOfCode": "def main():\n    print(\"=\" * 70)\n    print(\"LISTENING FOR LIDAR MESSAGES (30 second test)\")\n    print(\"=\" * 70)\n    print(f\"Channel: LIDAR_FRAME\")\n    print(f\"Started at: {time.strftime('%H:%M:%S')}\")\n    print(\"=\" * 70)\n    print()\n    # Initialize LCM with explicit multicast\n    lc = lcm.LCM(\"udpm://239.255.76.67:7667?ttl=255\")",
+        "detail": "shatapadi-mapping.test_listen_30s",
+        "documentation": {}
+    },
+    {
+        "label": "message_count",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_listen_30s",
+        "description": "shatapadi-mapping.test_listen_30s",
+        "peekOfCode": "message_count = 0\nstart_time = time.time()\nlast_message_time = 0\ndef handler(channel, data):\n    global message_count, last_message_time\n    message_count += 1\n    last_message_time = time.time()\n    try:\n        msg = lidar_frame_t.decode(data)\n        elapsed = time.time() - start_time",
+        "detail": "shatapadi-mapping.test_listen_30s",
+        "documentation": {}
+    },
+    {
+        "label": "start_time",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_listen_30s",
+        "description": "shatapadi-mapping.test_listen_30s",
+        "peekOfCode": "start_time = time.time()\nlast_message_time = 0\ndef handler(channel, data):\n    global message_count, last_message_time\n    message_count += 1\n    last_message_time = time.time()\n    try:\n        msg = lidar_frame_t.decode(data)\n        elapsed = time.time() - start_time\n        print(f\"[{elapsed:6.2f}s] Message #{message_count}: device={msg.device_id}, \"",
+        "detail": "shatapadi-mapping.test_listen_30s",
+        "documentation": {}
+    },
+    {
+        "label": "last_message_time",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_listen_30s",
+        "description": "shatapadi-mapping.test_listen_30s",
+        "peekOfCode": "last_message_time = 0\ndef handler(channel, data):\n    global message_count, last_message_time\n    message_count += 1\n    last_message_time = time.time()\n    try:\n        msg = lidar_frame_t.decode(data)\n        elapsed = time.time() - start_time\n        print(f\"[{elapsed:6.2f}s] Message #{message_count}: device={msg.device_id}, \"\n              f\"scan_id={msg.scan_id}, points={msg.num_points}, rate={msg.scan_rate_hz:.1f}Hz\")",
+        "detail": "shatapadi-mapping.test_listen_30s",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_local_lcm",
+        "description": "shatapadi-mapping.test_local_lcm",
+        "peekOfCode": "def handler(channel, data):\n    global received_count\n    received_count += 1\n    try:\n        msg = lidar_frame_t.decode(data)\n        print(f\"✓ Received message #{received_count}:\")\n        print(f\"  Device: {msg.device_id}\")\n        print(f\"  Scan ID: {msg.scan_id}\")\n        print(f\"  Points: {msg.num_points}\")\n        print(f\"  Scan rate: {msg.scan_rate_hz:.1f} Hz\")",
+        "detail": "shatapadi-mapping.test_local_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "receiver_thread",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_local_lcm",
+        "description": "shatapadi-mapping.test_local_lcm",
+        "peekOfCode": "def receiver_thread():\n    \"\"\"Receiver runs in background thread.\"\"\"\n    global stop_flag\n    lc = lcm.LCM()\n    lc.subscribe(\"LIDAR_FRAME\", handler)\n    print(\"Receiver: Subscribed to LIDAR_FRAME\\n\")\n    while not stop_flag:\n        lc.handle_timeout(100)  # 100ms timeout\ndef main():\n    global stop_flag",
+        "detail": "shatapadi-mapping.test_local_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_local_lcm",
+        "description": "shatapadi-mapping.test_local_lcm",
+        "peekOfCode": "def main():\n    global stop_flag\n    print(\"=\" * 70)\n    print(\"LOCAL LOOPBACK TEST - Publish and receive on same machine\")\n    print(\"=\" * 70)\n    print()\n    # Start receiver thread\n    print(\"Starting receiver thread...\")\n    recv_thread = threading.Thread(target=receiver_thread, daemon=True)\n    recv_thread.start()",
+        "detail": "shatapadi-mapping.test_local_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "received_count",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_local_lcm",
+        "description": "shatapadi-mapping.test_local_lcm",
+        "peekOfCode": "received_count = 0\nstop_flag = False\ndef handler(channel, data):\n    global received_count\n    received_count += 1\n    try:\n        msg = lidar_frame_t.decode(data)\n        print(f\"✓ Received message #{received_count}:\")\n        print(f\"  Device: {msg.device_id}\")\n        print(f\"  Scan ID: {msg.scan_id}\")",
+        "detail": "shatapadi-mapping.test_local_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "stop_flag",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_local_lcm",
+        "description": "shatapadi-mapping.test_local_lcm",
+        "peekOfCode": "stop_flag = False\ndef handler(channel, data):\n    global received_count\n    received_count += 1\n    try:\n        msg = lidar_frame_t.decode(data)\n        print(f\"✓ Received message #{received_count}:\")\n        print(f\"  Device: {msg.device_id}\")\n        print(f\"  Scan ID: {msg.scan_id}\")\n        print(f\"  Points: {msg.num_points}\")",
+        "detail": "shatapadi-mapping.test_local_lcm",
+        "documentation": {}
+    },
+    {
+        "label": "handler",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_macos",
+        "description": "shatapadi-mapping.test_macos",
+        "peekOfCode": "def handler(channel, data):\n    \"\"\"Handle incoming LCM messages.\"\"\"\n    global message_count, start_time\n    try:\n        # Decode the message\n        frame = lidar_frame_t.decode(data)\n        # Track timing\n        if start_time is None:\n            import time\n            start_time = time.time()",
+        "detail": "shatapadi-mapping.test_macos",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_macos",
+        "description": "shatapadi-mapping.test_macos",
+        "peekOfCode": "def main():\n    print(\"=\" * 70)\n    print(\"LiDAR Frame Receiver for MacOS\")\n    print(\"=\" * 70)\n    print()\n    # Use TTL=255 for cross-network communication\n    lcm_url = \"udpm://239.255.76.67:7667?ttl=255\"\n    print(f\"LCM URL: {lcm_url}\")\n    print(f\"Channel: LIDAR_FRAME\")\n    print(f\"Waiting for messages... (Press Ctrl+C to exit)\")",
+        "detail": "shatapadi-mapping.test_macos",
+        "documentation": {}
+    },
+    {
+        "label": "message_count",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_macos",
+        "description": "shatapadi-mapping.test_macos",
+        "peekOfCode": "message_count = 0\nstart_time = None\ndef handler(channel, data):\n    \"\"\"Handle incoming LCM messages.\"\"\"\n    global message_count, start_time\n    try:\n        # Decode the message\n        frame = lidar_frame_t.decode(data)\n        # Track timing\n        if start_time is None:",
+        "detail": "shatapadi-mapping.test_macos",
+        "documentation": {}
+    },
+    {
+        "label": "start_time",
+        "kind": 5,
+        "importPath": "shatapadi-mapping.test_macos",
+        "description": "shatapadi-mapping.test_macos",
+        "peekOfCode": "start_time = None\ndef handler(channel, data):\n    \"\"\"Handle incoming LCM messages.\"\"\"\n    global message_count, start_time\n    try:\n        # Decode the message\n        frame = lidar_frame_t.decode(data)\n        # Track timing\n        if start_time is None:\n            import time",
+        "detail": "shatapadi-mapping.test_macos",
+        "documentation": {}
+    },
+    {
+        "label": "test_multicast",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.test_multicast",
+        "description": "shatapadi-mapping.test_multicast",
+        "peekOfCode": "def test_multicast():\n    MCAST_GRP = '239.255.76.67'\n    MCAST_PORT = 7667\n    print(\"Testing multicast reception...\")\n    print(f\"Group: {MCAST_GRP}:{MCAST_PORT}\")\n    # Create UDP socket\n    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM, socket.IPPROTO_UDP)\n    sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)\n    # Bind to the port\n    sock.bind(('', MCAST_PORT))",
+        "detail": "shatapadi-mapping.test_multicast",
+        "documentation": {}
+    },
+    {
+        "label": "check_python_version",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.verify_install",
+        "description": "shatapadi-mapping.verify_install",
+        "peekOfCode": "def check_python_version():\n    \"\"\"Check Python version.\"\"\"\n    print(\"Checking Python version...\", end=\" \")\n    version = sys.version_info\n    if version.major >= 3 and version.minor >= 8:\n        print(f\"✓ {version.major}.{version.minor}.{version.micro}\")\n        return True\n    else:\n        print(f\"✗ {version.major}.{version.minor}.{version.micro} (need 3.8+)\")\n        return False",
+        "detail": "shatapadi-mapping.verify_install",
+        "documentation": {}
+    },
+    {
+        "label": "check_module",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.verify_install",
+        "description": "shatapadi-mapping.verify_install",
+        "peekOfCode": "def check_module(module_name, package_name=None):\n    \"\"\"Check if a module can be imported.\"\"\"\n    if package_name is None:\n        package_name = module_name\n    print(f\"Checking {package_name}...\", end=\" \")\n    try:\n        __import__(module_name)\n        print(\"✓\")\n        return True\n    except ImportError:",
+        "detail": "shatapadi-mapping.verify_install",
+        "documentation": {}
+    },
+    {
+        "label": "check_optional_module",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.verify_install",
+        "description": "shatapadi-mapping.verify_install",
+        "peekOfCode": "def check_optional_module(module_name, package_name=None):\n    \"\"\"Check optional module.\"\"\"\n    if package_name is None:\n        package_name = module_name\n    print(f\"Checking {package_name} (optional)...\", end=\" \")\n    try:\n        __import__(module_name)\n        print(\"✓\")\n        return True\n    except ImportError:",
+        "detail": "shatapadi-mapping.verify_install",
+        "documentation": {}
+    },
+    {
+        "label": "check_project_structure",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.verify_install",
+        "description": "shatapadi-mapping.verify_install",
+        "peekOfCode": "def check_project_structure():\n    \"\"\"Check project files exist.\"\"\"\n    print(\"\\nChecking project structure...\", end=\" \")\n    required_files = [\n        \"src/main.py\",\n        \"src/gui_main.py\",\n        \"src/lcm_listener.py\",\n        \"src/map_builder.py\",\n        \"src/renderer_2d.py\",\n        \"src/renderer_3d.py\",",
+        "detail": "shatapadi-mapping.verify_install",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "shatapadi-mapping.verify_install",
+        "description": "shatapadi-mapping.verify_install",
+        "peekOfCode": "def main():\n    \"\"\"Run all checks.\"\"\"\n    print(\"=\" * 60)\n    print(\"Shatapadi Mapping - Installation Verification\")\n    print(\"=\" * 60)\n    print()\n    checks = []\n    # Python version\n    checks.append(check_python_version())\n    print(\"\\nRequired dependencies:\")",
+        "detail": "shatapadi-mapping.verify_install",
+        "documentation": {}
+    }
+]

@@ -1,0 +1,10 @@
+package shatapadi;
+
+struct cmd_t
+{
+    int64_t  timestamp;
+    point_t  left_stick;   // x and y from -1.0 to 1.0
+    point_t  right_stick;  // x and y from -1.0 to 1.0
+    int8_t   power;    // 1 if pressed, 0 otherwise
+    int8_t   arm ;     // 1 if pressed, 0 otherwise
+}
