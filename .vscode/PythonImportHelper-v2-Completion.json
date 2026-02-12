@@ -1,5 +1,14 @@
 [
     {
+        "label": "lldb",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "lldb",
+        "description": "lldb",
+        "detail": "lldb",
+        "documentation": {}
+    },
+    {
         "label": "BytesIO",
         "importPath": "io",
         "description": "io",
@@ -331,15 +340,6 @@
         "importPath": "twist_t",
         "description": "twist_t",
         "detail": "twist_t",
-        "documentation": {}
-    },
-    {
-        "label": "lldb",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "lldb",
-        "description": "lldb",
-        "detail": "lldb",
         "documentation": {}
     },
     {
@@ -1685,6 +1685,15 @@
         "description": "lidar.point2d_t",
         "isExtraImport": true,
         "detail": "lidar.point2d_t",
+        "documentation": {}
+    },
+    {
+        "label": "handle_new_rx_page",
+        "kind": 2,
+        "importPath": "analytics_app.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "description": "analytics_app.ios.Flutter.ephemeral.flutter_lldb_helper",
+        "peekOfCode": "def handle_new_rx_page(frame: lldb.SBFrame, bp_loc, extra_args, intern_dict):\n    \"\"\"Intercept NOTIFY_DEBUGGER_ABOUT_RX_PAGES and touch the pages.\"\"\"\n    base = frame.register[\"x0\"].GetValueAsAddress()\n    page_len = frame.register[\"x1\"].GetValueAsUnsigned()\n    # Note: NOTIFY_DEBUGGER_ABOUT_RX_PAGES will check contents of the\n    # first page to see if handled it correctly. This makes diagnosing\n    # misconfiguration (e.g. missing breakpoint) easier.\n    data = bytearray(page_len)\n    data[0:8] = b'IHELPED!'\n    error = lldb.SBError()",
+        "detail": "analytics_app.ios.Flutter.ephemeral.flutter_lldb_helper",
         "documentation": {}
     },
     {

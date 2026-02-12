@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:hexapod_remote/services/websocket_service.dart';
+import 'package:hexapod_remote/widgets/auth_gate.dart';
 import 'dart:math' as math;
 
 void main() {
@@ -26,7 +27,9 @@ class RemoteApp extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFF1a2332),
         useMaterial3: true,
       ),
-      home: const RemoteScreen(),
+      home: const AuthGate(
+        child: RemoteScreen(),
+      ),
     );
   }
 }
