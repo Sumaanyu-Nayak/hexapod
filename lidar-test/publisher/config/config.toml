@@ -1,0 +1,45 @@
+# Default configuration for LiDAR Publisher
+# Copy this to config.toml and customize
+
+[device]
+port = "/dev/ttyUSB0"           # Serial port for LiDAR
+baudrate = 115200                # Baud rate (115200 for RPLiDAR A2/A3, 256000 for A1)
+device_id = "rplidar_a2_01"     # Identifier for this LiDAR
+auto_detect = true               # Try to auto-detect LiDAR type
+
+[scanning]
+scan_rate_hz = 10.0             # Target scan rate (5-15 Hz typical)
+decimation = 1                   # Publish every Nth point (1 = all points)
+min_distance_m = 0.15            # Minimum valid distance
+max_distance_m = 12.0            # Maximum valid distance
+num_points = 720                 # Points per scan (simulation: 360=1°, 720=0.5°, 1440=0.25°)
+
+[processing]
+calibration_offset_x = 0.0      # Calibration offset in meters
+calibration_offset_y = 0.0
+calibration_rotation_deg = 0.0  # Rotation offset in degrees
+downsample_factor = 1            # Downsample factor (1 = no downsampling)
+
+[publishing]
+lcm_channel = "LIDAR_FRAME"     # LCM channel name
+publish_rate_hz = 10.0          # Maximum publish rate
+compress = false                 # Enable compression (zlib)
+compression_level = 6            # Compression level (1-9)
+
+[queue]
+max_size = 10                    # Maximum queue size
+overflow_policy = "drop_oldest" # "drop_oldest" or "drop_latest"
+
+[network]
+# LCM URL - Use ttl=2 (same as working example_t.lcm)
+lcm_url = "udpm://239.255.76.67:7667?ttl=2"
+
+[health]
+enable_http = false              # Enable HTTP health endpoint
+http_port = 8080                 # Port for health endpoint
+http_host = "0.0.0.0"           # Bind address
+
+[logging]
+level = "INFO"                   # DEBUG, INFO, WARNING, ERROR
+log_file = ""                    # Leave empty for stdout only
+log_scan_stats_interval = 10    # Log stats every N scans

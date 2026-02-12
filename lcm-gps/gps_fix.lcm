@@ -1,0 +1,36 @@
+// LCM message definition for GPS data from BN-880 module
+// Combines data from GNGGA, GNRMC, and GNVTG NMEA sentences
+package gps;
+
+struct gps_fix_t {
+    // Timestamp
+    int64_t timestamp_us;        // Microseconds since epoch
+    int64_t gps_time_us;         // GPS time in microseconds since midnight UTC
+    
+    // Fix quality
+    int8_t fix_quality;          // 0=invalid, 1=GPS fix, 2=DGPS fix, etc.
+    int8_t fix_mode;             // A=autonomous, D=differential, E=estimated
+    int8_t satellites_used;      // Number of satellites used in fix
+    
+    // Position (from GGA/RMC)
+    double latitude_deg;         // Latitude in decimal degrees (positive = North)
+    double longitude_deg;        // Longitude in decimal degrees (positive = East)
+    double altitude_m;           // Altitude above mean sea level (meters)
+    double geoid_separation_m;   // Geoid separation (meters)
+    
+    // Dilution of precision (from GGA)
+    float hdop;                  // Horizontal dilution of precision
+    
+    // Velocity (from RMC/VTG)
+    float speed_knots;           // Speed over ground in knots
+    float speed_kmh;             // Speed over ground in km/h
+    float track_deg;             // Track angle in degrees (true north)
+    float magnetic_variation;    // Magnetic variation in degrees
+    
+    // Date (from RMC)
+    int32_t date;                // Date as DDMMYY
+    
+    // Raw NMEA sentence
+    string nmea_sentence;        // Last processed NMEA sentence
+    string sentence_type;        // Type of sentence (GGA, RMC, VTG, etc.)
+}
